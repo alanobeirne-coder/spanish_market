@@ -1,0 +1,328 @@
+﻿Audio file,Vendor,Voice,Type,Situation,Spanish,English
+lupe_greet_am.mp3,Doña Lupe,sage,vendor,Vendor greets you (morning missions),"¡Buenos días! Pase, pase.","Good morning! Come in, come in."
+lupe_greet_pm.mp3,Doña Lupe,sage,vendor,Vendor greets you (afternoon missions),"¡Buenas tardes! Pase, pase.","Good afternoon! Come in, come in."
+lupe_ask.mp3,Doña Lupe,sage,vendor,Vendor asks what you want,¿Qué va a llevar hoy?,What are you going to take today?
+lupe_more.mp3,Doña Lupe,sage,vendor,Vendor asks if you want anything else,¿Algo más?,Anything else?
+lupe_pardon.mp3,Doña Lupe,sage,vendor,Vendor did not understand (you picked a wrong answer),¿Perdón? No entiendo.,Excuse me? I don't understand.
+lupe_exact.mp3,Doña Lupe,sage,vendor,You paid the exact amount,Es exacto. ¡Muchas gracias!,That's exact. Thank you very much!
+lupe_bye.mp3,Doña Lupe,sage,vendor,Vendor says goodbye,¡Gracias! Hasta luego. Que tenga buen día.,Thanks! See you later. Have a nice day.
+chuy_greet_am.mp3,Don Chuy,onyx,vendor,Vendor greets you (morning missions),¡Buenos días! Bienvenido.,Good morning! Welcome.
+chuy_greet_pm.mp3,Don Chuy,onyx,vendor,Vendor greets you (afternoon missions),¡Buenas tardes! Bienvenido.,Good afternoon! Welcome.
+chuy_ask.mp3,Don Chuy,onyx,vendor,Vendor asks what you want,"Dígame, ¿qué necesita?","Tell me, what do you need?"
+chuy_more.mp3,Don Chuy,onyx,vendor,Vendor asks if you want anything else,¿Necesita algo más?,Do you need anything else?
+chuy_pardon.mp3,Don Chuy,onyx,vendor,Vendor did not understand (you picked a wrong answer),"¿Cómo? ¿Puede repetir, por favor?","What? Can you repeat that, please?"
+chuy_exact.mp3,Don Chuy,onyx,vendor,You paid the exact amount,Exacto. Gracias.,Exact. Thank you.
+chuy_bye.mp3,Don Chuy,onyx,vendor,Vendor says goodbye,Gracias. ¡Hasta pronto!,Thanks. See you soon!
+rosa_greet_am.mp3,Doña Rosa,coral,vendor,Vendor greets you (morning missions),¡Hola! ¡Buenos días!,Hi! Good morning!
+rosa_greet_pm.mp3,Doña Rosa,coral,vendor,Vendor greets you (afternoon missions),¡Hola! ¡Buenas tardes!,Hi! Good afternoon!
+rosa_ask.mp3,Doña Rosa,coral,vendor,Vendor asks what you want,¿Qué quiere comer hoy?,What do you want to eat today?
+rosa_more.mp3,Doña Rosa,coral,vendor,Vendor asks if you want anything else,¿Quiere algo más?,Do you want anything else?
+rosa_pardon.mp3,Doña Rosa,coral,vendor,Vendor did not understand (you picked a wrong answer),¿Perdón? ¿Qué dice?,Excuse me? What did you say?
+rosa_exact.mp3,Doña Rosa,coral,vendor,You paid the exact amount,¡Justo! Muchas gracias.,Just right! Thanks a lot.
+rosa_bye.mp3,Doña Rosa,coral,vendor,Vendor says goodbye,¡Buen provecho! Hasta luego.,Enjoy your food! See you later.
+lupe_price_tomates.mp3,Doña Lupe,sage,price,You ask how much tomatoes cost,Los tomates cuestan treinta pesos el kilo.,The tomatoes cost 30 pesos a kilo.
+lupe_ok_tomates_half.mp3,Doña Lupe,sage,confirm,You order half a kilo of tomatoes (confirmation + comment about the item),"Muy bien, medio kilo de tomates. ¡Están muy frescos!","All right, half a kilo of tomatoes. They're very fresh!"
+lupe_ok_tomates_one.mp3,Doña Lupe,sage,confirm,You order one kilo of tomatoes (confirmation + comment about the item),"Muy bien, un kilo de tomates. ¡Están muy frescos!","All right, one kilo of tomatoes. They're very fresh!"
+lupe_ok_tomates_two.mp3,Doña Lupe,sage,confirm,You order two kilos of tomatoes (confirmation + comment about the item),"Muy bien, dos kilos de tomates. ¡Están muy frescos!","All right, two kilos of tomatoes. They're very fresh!"
+lupe_price_cebollas.mp3,Doña Lupe,sage,price,You ask how much onions cost,Las cebollas cuestan veinte pesos el kilo.,The onions cost 20 pesos a kilo.
+lupe_ok_cebollas_half.mp3,Doña Lupe,sage,confirm,You order half a kilo of onions (confirmation + comment about the item),"Muy bien, medio kilo de cebollas. ¡Son del campo!","All right, half a kilo of onions. They're from the countryside!"
+lupe_ok_cebollas_one.mp3,Doña Lupe,sage,confirm,You order one kilo of onions (confirmation + comment about the item),"Muy bien, un kilo de cebollas. ¡Son del campo!","All right, one kilo of onions. They're from the countryside!"
+lupe_ok_cebollas_two.mp3,Doña Lupe,sage,confirm,You order two kilos of onions (confirmation + comment about the item),"Muy bien, dos kilos de cebollas. ¡Son del campo!","All right, two kilos of onions. They're from the countryside!"
+lupe_price_zanahorias.mp3,Doña Lupe,sage,price,You ask how much carrots cost,Las zanahorias cuestan veinte pesos el kilo.,The carrots cost 20 pesos a kilo.
+lupe_ok_zanahorias_half.mp3,Doña Lupe,sage,confirm,You order half a kilo of carrots (confirmation + comment about the item),"Muy bien, medio kilo de zanahorias. ¡Están muy dulces!","All right, half a kilo of carrots. They're very sweet!"
+lupe_ok_zanahorias_one.mp3,Doña Lupe,sage,confirm,You order one kilo of carrots (confirmation + comment about the item),"Muy bien, un kilo de zanahorias. ¡Están muy dulces!","All right, one kilo of carrots. They're very sweet!"
+lupe_ok_zanahorias_two.mp3,Doña Lupe,sage,confirm,You order two kilos of carrots (confirmation + comment about the item),"Muy bien, dos kilos de zanahorias. ¡Están muy dulces!","All right, two kilos of carrots. They're very sweet!"
+lupe_price_papas.mp3,Doña Lupe,sage,price,You ask how much potatoes cost,Las papas cuestan treinta pesos el kilo.,The potatoes cost 30 pesos a kilo.
+lupe_ok_papas_half.mp3,Doña Lupe,sage,confirm,You order half a kilo of potatoes (confirmation + comment about the item),"Muy bien, medio kilo de papas. ¡Son perfectas para una sopa!","All right, half a kilo of potatoes. They're perfect for a soup!"
+lupe_ok_papas_one.mp3,Doña Lupe,sage,confirm,You order one kilo of potatoes (confirmation + comment about the item),"Muy bien, un kilo de papas. ¡Son perfectas para una sopa!","All right, one kilo of potatoes. They're perfect for a soup!"
+lupe_ok_papas_two.mp3,Doña Lupe,sage,confirm,You order two kilos of potatoes (confirmation + comment about the item),"Muy bien, dos kilos de papas. ¡Son perfectas para una sopa!","All right, two kilos of potatoes. They're perfect for a soup!"
+lupe_price_limones.mp3,Doña Lupe,sage,price,You ask how much limes cost,Los limones cuestan cuarenta pesos el kilo.,The limes cost 40 pesos a kilo.
+lupe_ok_limones_half.mp3,Doña Lupe,sage,confirm,You order half a kilo of limes (confirmation + comment about the item),"Muy bien, medio kilo de limones. ¡Están muy jugosos!","All right, half a kilo of limes. They're very juicy!"
+lupe_ok_limones_one.mp3,Doña Lupe,sage,confirm,You order one kilo of limes (confirmation + comment about the item),"Muy bien, un kilo de limones. ¡Están muy jugosos!","All right, one kilo of limes. They're very juicy!"
+lupe_ok_limones_two.mp3,Doña Lupe,sage,confirm,You order two kilos of limes (confirmation + comment about the item),"Muy bien, dos kilos de limones. ¡Están muy jugosos!","All right, two kilos of limes. They're very juicy!"
+lupe_price_aguacates.mp3,Doña Lupe,sage,price,You ask how much avocados cost,Los aguacates cuestan sesenta pesos el kilo.,The avocados cost 60 pesos a kilo.
+lupe_ok_aguacates_half.mp3,Doña Lupe,sage,confirm,You order half a kilo of avocados (confirmation + comment about the item),"Muy bien, medio kilo de aguacates. ¡Están maduros!","All right, half a kilo of avocados. They're ripe!"
+lupe_ok_aguacates_one.mp3,Doña Lupe,sage,confirm,You order one kilo of avocados (confirmation + comment about the item),"Muy bien, un kilo de aguacates. ¡Están maduros!","All right, one kilo of avocados. They're ripe!"
+lupe_ok_aguacates_two.mp3,Doña Lupe,sage,confirm,You order two kilos of avocados (confirmation + comment about the item),"Muy bien, dos kilos de aguacates. ¡Están maduros!","All right, two kilos of avocados. They're ripe!"
+chuy_price_pollo.mp3,Don Chuy,onyx,price,You ask how much chicken cost,El pollo cuesta noventa pesos el kilo.,The chicken costs 90 pesos a kilo.
+chuy_ok_pollo_half.mp3,Don Chuy,onyx,confirm,You order half a kilo of chicken (confirmation + comment about the item),"Muy bien, medio kilo de pollo. Es pollo fresco de hoy.","All right, half a kilo of chicken. It's fresh chicken from today."
+chuy_ok_pollo_one.mp3,Don Chuy,onyx,confirm,You order one kilo of chicken (confirmation + comment about the item),"Muy bien, un kilo de pollo. Es pollo fresco de hoy.","All right, one kilo of chicken. It's fresh chicken from today."
+chuy_ok_pollo_two.mp3,Don Chuy,onyx,confirm,You order two kilos of chicken (confirmation + comment about the item),"Muy bien, dos kilos de pollo. Es pollo fresco de hoy.","All right, two kilos of chicken. It's fresh chicken from today."
+chuy_price_res.mp3,Don Chuy,onyx,price,You ask how much beef cost,La carne de res cuesta ciento ochenta pesos el kilo.,The beef costs 180 pesos a kilo.
+chuy_ok_res_half.mp3,Don Chuy,onyx,confirm,You order half a kilo of beef (confirmation + comment about the item),"Muy bien, medio kilo de carne de res. Es carne de primera.","All right, half a kilo of beef. It's top-quality meat."
+chuy_ok_res_one.mp3,Don Chuy,onyx,confirm,You order one kilo of beef (confirmation + comment about the item),"Muy bien, un kilo de carne de res. Es carne de primera.","All right, one kilo of beef. It's top-quality meat."
+chuy_price_pescado.mp3,Don Chuy,onyx,price,You ask how much fish cost,El pescado cuesta ciento cuarenta pesos el kilo.,The fish costs 140 pesos a kilo.
+chuy_ok_pescado_half.mp3,Don Chuy,onyx,confirm,You order half a kilo of fish (confirmation + comment about the item),"Muy bien, medio kilo de pescado. El pescado llegó esta mañana.","All right, half a kilo of fish. The fish arrived this morning."
+chuy_ok_pescado_one.mp3,Don Chuy,onyx,confirm,You order one kilo of fish (confirmation + comment about the item),"Muy bien, un kilo de pescado. El pescado llegó esta mañana.","All right, one kilo of fish. The fish arrived this morning."
+chuy_price_camarones.mp3,Don Chuy,onyx,price,You ask how much shrimp cost,Los camarones cuestan doscientos cuarenta pesos el kilo.,The shrimp cost 240 pesos a kilo.
+chuy_ok_camarones_half.mp3,Don Chuy,onyx,confirm,You order half a kilo of shrimp (confirmation + comment about the item),"Muy bien, medio kilo de camarones. Los camarones están muy frescos.","All right, half a kilo of shrimp. The shrimp are very fresh."
+chuy_price_chuletas.mp3,Don Chuy,onyx,price,You ask how much pork chops cost,Las chuletas de cerdo cuestan ciento veinte pesos el kilo.,The pork chops cost 120 pesos a kilo.
+chuy_ok_chuletas_half.mp3,Don Chuy,onyx,confirm,You order half a kilo of pork chops (confirmation + comment about the item),"Muy bien, medio kilo de chuletas de cerdo. Están muy buenas.","All right, half a kilo of pork chops. They're very good."
+chuy_ok_chuletas_one.mp3,Don Chuy,onyx,confirm,You order one kilo of pork chops (confirmation + comment about the item),"Muy bien, un kilo de chuletas de cerdo. Están muy buenas.","All right, one kilo of pork chops. They're very good."
+rosa_price_pastor.mp3,Doña Rosa,coral,price,You ask how much tacos al pastor cost,Los tacos al pastor cuestan quince pesos cada uno.,The tacos al pastor cost 15 pesos each.
+rosa_ok_pastor_t2.mp3,Doña Rosa,coral,confirm,You order two tacos al pastor (confirmation + comment about the item),"Muy bien, dos tacos al pastor. ¡Están recién hechos!","All right, two tacos al pastor. They're freshly made!"
+rosa_ok_pastor_t3.mp3,Doña Rosa,coral,confirm,You order three tacos al pastor (confirmation + comment about the item),"Muy bien, tres tacos al pastor. ¡Están recién hechos!","All right, three tacos al pastor. They're freshly made!"
+rosa_ok_pastor_t4.mp3,Doña Rosa,coral,confirm,You order four tacos al pastor (confirmation + comment about the item),"Muy bien, cuatro tacos al pastor. ¡Están recién hechos!","All right, four tacos al pastor. They're freshly made!"
+rosa_price_tpescado.mp3,Doña Rosa,coral,price,You ask how much fish tacos cost,Los tacos de pescado cuestan veinticinco pesos cada uno.,The fish tacos cost 25 pesos each.
+rosa_ok_tpescado_t2.mp3,Doña Rosa,coral,confirm,You order two fish tacos (confirmation + comment about the item),"Muy bien, dos tacos de pescado. ¡Son mi especialidad!","All right, two fish tacos. They're my specialty!"
+rosa_ok_tpescado_t3.mp3,Doña Rosa,coral,confirm,You order three fish tacos (confirmation + comment about the item),"Muy bien, tres tacos de pescado. ¡Son mi especialidad!","All right, three fish tacos. They're my specialty!"
+rosa_ok_tpescado_t4.mp3,Doña Rosa,coral,confirm,You order four fish tacos (confirmation + comment about the item),"Muy bien, cuatro tacos de pescado. ¡Son mi especialidad!","All right, four fish tacos. They're my specialty!"
+rosa_price_tcamaron.mp3,Doña Rosa,coral,price,You ask how much shrimp tacos cost,Los tacos de camarón cuestan treinta pesos cada uno.,The shrimp tacos cost 30 pesos each.
+rosa_ok_tcamaron_t2.mp3,Doña Rosa,coral,confirm,You order two shrimp tacos (confirmation + comment about the item),"Muy bien, dos tacos de camarón. ¡Son los favoritos de todos!","All right, two shrimp tacos. They're everyone's favorites!"
+rosa_ok_tcamaron_t3.mp3,Doña Rosa,coral,confirm,You order three shrimp tacos (confirmation + comment about the item),"Muy bien, tres tacos de camarón. ¡Son los favoritos de todos!","All right, three shrimp tacos. They're everyone's favorites!"
+rosa_ok_tcamaron_t4.mp3,Doña Rosa,coral,confirm,You order four shrimp tacos (confirmation + comment about the item),"Muy bien, cuatro tacos de camarón. ¡Son los favoritos de todos!","All right, four shrimp tacos. They're everyone's favorites!"
+rosa_price_ceviche.mp3,Doña Rosa,coral,price,You ask how much ceviche tostada cost,La tostada de ceviche cuesta treinta y cinco pesos.,The ceviche tostada costs 35 pesos.
+rosa_ok_ceviche_c1.mp3,Doña Rosa,coral,confirm,You order one ceviche tostada (confirmation + comment about the item),"Muy bien, una tostada de ceviche. El ceviche es muy fresco.","All right, one ceviche tostada. The ceviche is very fresh."
+rosa_ok_ceviche_c2.mp3,Doña Rosa,coral,confirm,You order two ceviche tostadas (confirmation + comment about the item),"Muy bien, dos tostadas de ceviche. El ceviche es muy fresco.","All right, two ceviche tostadas. The ceviche is very fresh."
+rosa_price_cafe.mp3,Doña Rosa,coral,price,You ask how much coffee cost,El café cuesta veinte pesos.,The coffee costs 20 pesos.
+rosa_ok_cafe_d1.mp3,Doña Rosa,coral,confirm,You order one coffee (confirmation + comment about the item),"Muy bien, un café. El café está caliente.","All right, one coffee. The coffee is hot."
+rosa_ok_cafe_d2.mp3,Doña Rosa,coral,confirm,You order two coffees (confirmation + comment about the item),"Muy bien, dos cafés. El café está caliente.","All right, two coffees. The coffee is hot."
+rosa_price_limonada.mp3,Doña Rosa,coral,price,You ask how much lemonade cost,La limonada cuesta veinte pesos.,The lemonade costs 20 pesos.
+rosa_ok_limonada_d1.mp3,Doña Rosa,coral,confirm,You order one lemonade (confirmation + comment about the item),"Muy bien, una limonada. La limonada está muy fría.","All right, one lemonade. The lemonade is very cold."
+rosa_ok_limonada_d2.mp3,Doña Rosa,coral,confirm,You order two lemonades (confirmation + comment about the item),"Muy bien, dos limonadas. La limonada está muy fría.","All right, two lemonades. The lemonade is very cold."
+rosa_price_agua.mp3,Doña Rosa,coral,price,You ask how much water cost,El agua cuesta quince pesos.,The water costs 15 pesos.
+rosa_ok_agua_d1.mp3,Doña Rosa,coral,confirm,You order one water (confirmation + comment about the item),"Muy bien, un agua. El agua está fría.","All right, one water. The water is cold."
+rosa_ok_agua_d2.mp3,Doña Rosa,coral,confirm,You order two waters (confirmation + comment about the item),"Muy bien, dos aguas. El agua está fría.","All right, two waters. The water is cold."
+rosa_price_jnaranja.mp3,Doña Rosa,coral,price,You ask how much orange juice cost,El jugo de naranja cuesta veinticinco pesos.,The orange juice costs 25 pesos.
+rosa_ok_jnaranja_d1.mp3,Doña Rosa,coral,confirm,You order one orange juice (confirmation + comment about the item),"Muy bien, un jugo de naranja. Es jugo natural.","All right, one orange juice. It's natural juice."
+rosa_ok_jnaranja_d2.mp3,Doña Rosa,coral,confirm,You order two orange juices (confirmation + comment about the item),"Muy bien, dos jugos de naranja. Es jugo natural.","All right, two orange juices. It's natural juice."
+rosa_price_jmango.mp3,Doña Rosa,coral,price,You ask how much mango juice cost,El jugo de mango cuesta treinta pesos.,The mango juice costs 30 pesos.
+rosa_ok_jmango_d1.mp3,Doña Rosa,coral,confirm,You order one mango juice (confirmation + comment about the item),"Muy bien, un jugo de mango. Es jugo natural.","All right, one mango juice. It's natural juice."
+rosa_ok_jmango_d2.mp3,Doña Rosa,coral,confirm,You order two mango juices (confirmation + comment about the item),"Muy bien, dos jugos de mango. Es jugo natural.","All right, two mango juices. It's natural juice."
+lupe_tot_5.mp3,Doña Lupe,sage,total,Total to pay = 5 pesos,Muy bien. En total son cinco pesos.,All right. That's 5 pesos in total.
+lupe_tot_10.mp3,Doña Lupe,sage,total,Total to pay = 10 pesos,Muy bien. En total son diez pesos.,All right. That's 10 pesos in total.
+lupe_tot_15.mp3,Doña Lupe,sage,total,Total to pay = 15 pesos,Muy bien. En total son quince pesos.,All right. That's 15 pesos in total.
+lupe_tot_20.mp3,Doña Lupe,sage,total,Total to pay = 20 pesos,Muy bien. En total son veinte pesos.,All right. That's 20 pesos in total.
+lupe_tot_25.mp3,Doña Lupe,sage,total,Total to pay = 25 pesos,Muy bien. En total son veinticinco pesos.,All right. That's 25 pesos in total.
+lupe_tot_30.mp3,Doña Lupe,sage,total,Total to pay = 30 pesos,Muy bien. En total son treinta pesos.,All right. That's 30 pesos in total.
+lupe_tot_35.mp3,Doña Lupe,sage,total,Total to pay = 35 pesos,Muy bien. En total son treinta y cinco pesos.,All right. That's 35 pesos in total.
+lupe_tot_40.mp3,Doña Lupe,sage,total,Total to pay = 40 pesos,Muy bien. En total son cuarenta pesos.,All right. That's 40 pesos in total.
+lupe_tot_45.mp3,Doña Lupe,sage,total,Total to pay = 45 pesos,Muy bien. En total son cuarenta y cinco pesos.,All right. That's 45 pesos in total.
+lupe_tot_50.mp3,Doña Lupe,sage,total,Total to pay = 50 pesos,Muy bien. En total son cincuenta pesos.,All right. That's 50 pesos in total.
+lupe_tot_55.mp3,Doña Lupe,sage,total,Total to pay = 55 pesos,Muy bien. En total son cincuenta y cinco pesos.,All right. That's 55 pesos in total.
+lupe_tot_60.mp3,Doña Lupe,sage,total,Total to pay = 60 pesos,Muy bien. En total son sesenta pesos.,All right. That's 60 pesos in total.
+lupe_tot_65.mp3,Doña Lupe,sage,total,Total to pay = 65 pesos,Muy bien. En total son sesenta y cinco pesos.,All right. That's 65 pesos in total.
+lupe_tot_70.mp3,Doña Lupe,sage,total,Total to pay = 70 pesos,Muy bien. En total son setenta pesos.,All right. That's 70 pesos in total.
+lupe_tot_75.mp3,Doña Lupe,sage,total,Total to pay = 75 pesos,Muy bien. En total son setenta y cinco pesos.,All right. That's 75 pesos in total.
+lupe_tot_80.mp3,Doña Lupe,sage,total,Total to pay = 80 pesos,Muy bien. En total son ochenta pesos.,All right. That's 80 pesos in total.
+lupe_tot_85.mp3,Doña Lupe,sage,total,Total to pay = 85 pesos,Muy bien. En total son ochenta y cinco pesos.,All right. That's 85 pesos in total.
+lupe_tot_90.mp3,Doña Lupe,sage,total,Total to pay = 90 pesos,Muy bien. En total son noventa pesos.,All right. That's 90 pesos in total.
+lupe_tot_95.mp3,Doña Lupe,sage,total,Total to pay = 95 pesos,Muy bien. En total son noventa y cinco pesos.,All right. That's 95 pesos in total.
+lupe_tot_100.mp3,Doña Lupe,sage,total,Total to pay = 100 pesos,Muy bien. En total son cien pesos.,All right. That's 100 pesos in total.
+lupe_tot_105.mp3,Doña Lupe,sage,total,Total to pay = 105 pesos,Muy bien. En total son ciento cinco pesos.,All right. That's 105 pesos in total.
+lupe_tot_110.mp3,Doña Lupe,sage,total,Total to pay = 110 pesos,Muy bien. En total son ciento diez pesos.,All right. That's 110 pesos in total.
+lupe_tot_115.mp3,Doña Lupe,sage,total,Total to pay = 115 pesos,Muy bien. En total son ciento quince pesos.,All right. That's 115 pesos in total.
+lupe_tot_120.mp3,Doña Lupe,sage,total,Total to pay = 120 pesos,Muy bien. En total son ciento veinte pesos.,All right. That's 120 pesos in total.
+lupe_tot_125.mp3,Doña Lupe,sage,total,Total to pay = 125 pesos,Muy bien. En total son ciento veinticinco pesos.,All right. That's 125 pesos in total.
+lupe_tot_130.mp3,Doña Lupe,sage,total,Total to pay = 130 pesos,Muy bien. En total son ciento treinta pesos.,All right. That's 130 pesos in total.
+lupe_tot_135.mp3,Doña Lupe,sage,total,Total to pay = 135 pesos,Muy bien. En total son ciento treinta y cinco pesos.,All right. That's 135 pesos in total.
+lupe_tot_140.mp3,Doña Lupe,sage,total,Total to pay = 140 pesos,Muy bien. En total son ciento cuarenta pesos.,All right. That's 140 pesos in total.
+lupe_tot_145.mp3,Doña Lupe,sage,total,Total to pay = 145 pesos,Muy bien. En total son ciento cuarenta y cinco pesos.,All right. That's 145 pesos in total.
+lupe_tot_150.mp3,Doña Lupe,sage,total,Total to pay = 150 pesos,Muy bien. En total son ciento cincuenta pesos.,All right. That's 150 pesos in total.
+lupe_tot_155.mp3,Doña Lupe,sage,total,Total to pay = 155 pesos,Muy bien. En total son ciento cincuenta y cinco pesos.,All right. That's 155 pesos in total.
+lupe_tot_160.mp3,Doña Lupe,sage,total,Total to pay = 160 pesos,Muy bien. En total son ciento sesenta pesos.,All right. That's 160 pesos in total.
+lupe_tot_165.mp3,Doña Lupe,sage,total,Total to pay = 165 pesos,Muy bien. En total son ciento sesenta y cinco pesos.,All right. That's 165 pesos in total.
+lupe_tot_170.mp3,Doña Lupe,sage,total,Total to pay = 170 pesos,Muy bien. En total son ciento setenta pesos.,All right. That's 170 pesos in total.
+lupe_tot_175.mp3,Doña Lupe,sage,total,Total to pay = 175 pesos,Muy bien. En total son ciento setenta y cinco pesos.,All right. That's 175 pesos in total.
+lupe_tot_180.mp3,Doña Lupe,sage,total,Total to pay = 180 pesos,Muy bien. En total son ciento ochenta pesos.,All right. That's 180 pesos in total.
+lupe_tot_185.mp3,Doña Lupe,sage,total,Total to pay = 185 pesos,Muy bien. En total son ciento ochenta y cinco pesos.,All right. That's 185 pesos in total.
+lupe_tot_190.mp3,Doña Lupe,sage,total,Total to pay = 190 pesos,Muy bien. En total son ciento noventa pesos.,All right. That's 190 pesos in total.
+lupe_tot_195.mp3,Doña Lupe,sage,total,Total to pay = 195 pesos,Muy bien. En total son ciento noventa y cinco pesos.,All right. That's 195 pesos in total.
+lupe_tot_200.mp3,Doña Lupe,sage,total,Total to pay = 200 pesos,Muy bien. En total son doscientos pesos.,All right. That's 200 pesos in total.
+lupe_chg_5.mp3,Doña Lupe,sage,change,Change given = 5 pesos,Aquí tiene su cambio: cinco pesos. ¡Gracias!,Here is your change: 5 pesos. Thank you!
+lupe_chg_10.mp3,Doña Lupe,sage,change,Change given = 10 pesos,Aquí tiene su cambio: diez pesos. ¡Gracias!,Here is your change: 10 pesos. Thank you!
+lupe_chg_15.mp3,Doña Lupe,sage,change,Change given = 15 pesos,Aquí tiene su cambio: quince pesos. ¡Gracias!,Here is your change: 15 pesos. Thank you!
+lupe_chg_20.mp3,Doña Lupe,sage,change,Change given = 20 pesos,Aquí tiene su cambio: veinte pesos. ¡Gracias!,Here is your change: 20 pesos. Thank you!
+lupe_chg_25.mp3,Doña Lupe,sage,change,Change given = 25 pesos,Aquí tiene su cambio: veinticinco pesos. ¡Gracias!,Here is your change: 25 pesos. Thank you!
+lupe_chg_30.mp3,Doña Lupe,sage,change,Change given = 30 pesos,Aquí tiene su cambio: treinta pesos. ¡Gracias!,Here is your change: 30 pesos. Thank you!
+lupe_chg_35.mp3,Doña Lupe,sage,change,Change given = 35 pesos,Aquí tiene su cambio: treinta y cinco pesos. ¡Gracias!,Here is your change: 35 pesos. Thank you!
+lupe_chg_40.mp3,Doña Lupe,sage,change,Change given = 40 pesos,Aquí tiene su cambio: cuarenta pesos. ¡Gracias!,Here is your change: 40 pesos. Thank you!
+lupe_chg_45.mp3,Doña Lupe,sage,change,Change given = 45 pesos,Aquí tiene su cambio: cuarenta y cinco pesos. ¡Gracias!,Here is your change: 45 pesos. Thank you!
+lupe_chg_50.mp3,Doña Lupe,sage,change,Change given = 50 pesos,Aquí tiene su cambio: cincuenta pesos. ¡Gracias!,Here is your change: 50 pesos. Thank you!
+lupe_chg_55.mp3,Doña Lupe,sage,change,Change given = 55 pesos,Aquí tiene su cambio: cincuenta y cinco pesos. ¡Gracias!,Here is your change: 55 pesos. Thank you!
+lupe_chg_60.mp3,Doña Lupe,sage,change,Change given = 60 pesos,Aquí tiene su cambio: sesenta pesos. ¡Gracias!,Here is your change: 60 pesos. Thank you!
+lupe_chg_65.mp3,Doña Lupe,sage,change,Change given = 65 pesos,Aquí tiene su cambio: sesenta y cinco pesos. ¡Gracias!,Here is your change: 65 pesos. Thank you!
+lupe_chg_70.mp3,Doña Lupe,sage,change,Change given = 70 pesos,Aquí tiene su cambio: setenta pesos. ¡Gracias!,Here is your change: 70 pesos. Thank you!
+lupe_chg_75.mp3,Doña Lupe,sage,change,Change given = 75 pesos,Aquí tiene su cambio: setenta y cinco pesos. ¡Gracias!,Here is your change: 75 pesos. Thank you!
+lupe_chg_80.mp3,Doña Lupe,sage,change,Change given = 80 pesos,Aquí tiene su cambio: ochenta pesos. ¡Gracias!,Here is your change: 80 pesos. Thank you!
+lupe_chg_85.mp3,Doña Lupe,sage,change,Change given = 85 pesos,Aquí tiene su cambio: ochenta y cinco pesos. ¡Gracias!,Here is your change: 85 pesos. Thank you!
+lupe_chg_90.mp3,Doña Lupe,sage,change,Change given = 90 pesos,Aquí tiene su cambio: noventa pesos. ¡Gracias!,Here is your change: 90 pesos. Thank you!
+lupe_chg_95.mp3,Doña Lupe,sage,change,Change given = 95 pesos,Aquí tiene su cambio: noventa y cinco pesos. ¡Gracias!,Here is your change: 95 pesos. Thank you!
+lupe_chg_100.mp3,Doña Lupe,sage,change,Change given = 100 pesos,Aquí tiene su cambio: cien pesos. ¡Gracias!,Here is your change: 100 pesos. Thank you!
+lupe_chg_105.mp3,Doña Lupe,sage,change,Change given = 105 pesos,Aquí tiene su cambio: ciento cinco pesos. ¡Gracias!,Here is your change: 105 pesos. Thank you!
+lupe_chg_110.mp3,Doña Lupe,sage,change,Change given = 110 pesos,Aquí tiene su cambio: ciento diez pesos. ¡Gracias!,Here is your change: 110 pesos. Thank you!
+lupe_chg_115.mp3,Doña Lupe,sage,change,Change given = 115 pesos,Aquí tiene su cambio: ciento quince pesos. ¡Gracias!,Here is your change: 115 pesos. Thank you!
+lupe_chg_120.mp3,Doña Lupe,sage,change,Change given = 120 pesos,Aquí tiene su cambio: ciento veinte pesos. ¡Gracias!,Here is your change: 120 pesos. Thank you!
+lupe_chg_125.mp3,Doña Lupe,sage,change,Change given = 125 pesos,Aquí tiene su cambio: ciento veinticinco pesos. ¡Gracias!,Here is your change: 125 pesos. Thank you!
+lupe_chg_130.mp3,Doña Lupe,sage,change,Change given = 130 pesos,Aquí tiene su cambio: ciento treinta pesos. ¡Gracias!,Here is your change: 130 pesos. Thank you!
+lupe_chg_135.mp3,Doña Lupe,sage,change,Change given = 135 pesos,Aquí tiene su cambio: ciento treinta y cinco pesos. ¡Gracias!,Here is your change: 135 pesos. Thank you!
+lupe_chg_140.mp3,Doña Lupe,sage,change,Change given = 140 pesos,Aquí tiene su cambio: ciento cuarenta pesos. ¡Gracias!,Here is your change: 140 pesos. Thank you!
+lupe_chg_145.mp3,Doña Lupe,sage,change,Change given = 145 pesos,Aquí tiene su cambio: ciento cuarenta y cinco pesos. ¡Gracias!,Here is your change: 145 pesos. Thank you!
+lupe_chg_150.mp3,Doña Lupe,sage,change,Change given = 150 pesos,Aquí tiene su cambio: ciento cincuenta pesos. ¡Gracias!,Here is your change: 150 pesos. Thank you!
+lupe_chg_155.mp3,Doña Lupe,sage,change,Change given = 155 pesos,Aquí tiene su cambio: ciento cincuenta y cinco pesos. ¡Gracias!,Here is your change: 155 pesos. Thank you!
+lupe_chg_160.mp3,Doña Lupe,sage,change,Change given = 160 pesos,Aquí tiene su cambio: ciento sesenta pesos. ¡Gracias!,Here is your change: 160 pesos. Thank you!
+lupe_chg_165.mp3,Doña Lupe,sage,change,Change given = 165 pesos,Aquí tiene su cambio: ciento sesenta y cinco pesos. ¡Gracias!,Here is your change: 165 pesos. Thank you!
+lupe_chg_170.mp3,Doña Lupe,sage,change,Change given = 170 pesos,Aquí tiene su cambio: ciento setenta pesos. ¡Gracias!,Here is your change: 170 pesos. Thank you!
+lupe_chg_175.mp3,Doña Lupe,sage,change,Change given = 175 pesos,Aquí tiene su cambio: ciento setenta y cinco pesos. ¡Gracias!,Here is your change: 175 pesos. Thank you!
+lupe_chg_180.mp3,Doña Lupe,sage,change,Change given = 180 pesos,Aquí tiene su cambio: ciento ochenta pesos. ¡Gracias!,Here is your change: 180 pesos. Thank you!
+lupe_chg_185.mp3,Doña Lupe,sage,change,Change given = 185 pesos,Aquí tiene su cambio: ciento ochenta y cinco pesos. ¡Gracias!,Here is your change: 185 pesos. Thank you!
+lupe_chg_190.mp3,Doña Lupe,sage,change,Change given = 190 pesos,Aquí tiene su cambio: ciento noventa pesos. ¡Gracias!,Here is your change: 190 pesos. Thank you!
+lupe_chg_195.mp3,Doña Lupe,sage,change,Change given = 195 pesos,Aquí tiene su cambio: ciento noventa y cinco pesos. ¡Gracias!,Here is your change: 195 pesos. Thank you!
+chuy_tot_5.mp3,Don Chuy,onyx,total,Total to pay = 5 pesos,Son cinco pesos.,That's 5 pesos.
+chuy_tot_10.mp3,Don Chuy,onyx,total,Total to pay = 10 pesos,Son diez pesos.,That's 10 pesos.
+chuy_tot_15.mp3,Don Chuy,onyx,total,Total to pay = 15 pesos,Son quince pesos.,That's 15 pesos.
+chuy_tot_20.mp3,Don Chuy,onyx,total,Total to pay = 20 pesos,Son veinte pesos.,That's 20 pesos.
+chuy_tot_25.mp3,Don Chuy,onyx,total,Total to pay = 25 pesos,Son veinticinco pesos.,That's 25 pesos.
+chuy_tot_30.mp3,Don Chuy,onyx,total,Total to pay = 30 pesos,Son treinta pesos.,That's 30 pesos.
+chuy_tot_35.mp3,Don Chuy,onyx,total,Total to pay = 35 pesos,Son treinta y cinco pesos.,That's 35 pesos.
+chuy_tot_40.mp3,Don Chuy,onyx,total,Total to pay = 40 pesos,Son cuarenta pesos.,That's 40 pesos.
+chuy_tot_45.mp3,Don Chuy,onyx,total,Total to pay = 45 pesos,Son cuarenta y cinco pesos.,That's 45 pesos.
+chuy_tot_50.mp3,Don Chuy,onyx,total,Total to pay = 50 pesos,Son cincuenta pesos.,That's 50 pesos.
+chuy_tot_55.mp3,Don Chuy,onyx,total,Total to pay = 55 pesos,Son cincuenta y cinco pesos.,That's 55 pesos.
+chuy_tot_60.mp3,Don Chuy,onyx,total,Total to pay = 60 pesos,Son sesenta pesos.,That's 60 pesos.
+chuy_tot_65.mp3,Don Chuy,onyx,total,Total to pay = 65 pesos,Son sesenta y cinco pesos.,That's 65 pesos.
+chuy_tot_70.mp3,Don Chuy,onyx,total,Total to pay = 70 pesos,Son setenta pesos.,That's 70 pesos.
+chuy_tot_75.mp3,Don Chuy,onyx,total,Total to pay = 75 pesos,Son setenta y cinco pesos.,That's 75 pesos.
+chuy_tot_80.mp3,Don Chuy,onyx,total,Total to pay = 80 pesos,Son ochenta pesos.,That's 80 pesos.
+chuy_tot_85.mp3,Don Chuy,onyx,total,Total to pay = 85 pesos,Son ochenta y cinco pesos.,That's 85 pesos.
+chuy_tot_90.mp3,Don Chuy,onyx,total,Total to pay = 90 pesos,Son noventa pesos.,That's 90 pesos.
+chuy_tot_95.mp3,Don Chuy,onyx,total,Total to pay = 95 pesos,Son noventa y cinco pesos.,That's 95 pesos.
+chuy_tot_100.mp3,Don Chuy,onyx,total,Total to pay = 100 pesos,Son cien pesos.,That's 100 pesos.
+chuy_tot_105.mp3,Don Chuy,onyx,total,Total to pay = 105 pesos,Son ciento cinco pesos.,That's 105 pesos.
+chuy_tot_110.mp3,Don Chuy,onyx,total,Total to pay = 110 pesos,Son ciento diez pesos.,That's 110 pesos.
+chuy_tot_115.mp3,Don Chuy,onyx,total,Total to pay = 115 pesos,Son ciento quince pesos.,That's 115 pesos.
+chuy_tot_120.mp3,Don Chuy,onyx,total,Total to pay = 120 pesos,Son ciento veinte pesos.,That's 120 pesos.
+chuy_tot_125.mp3,Don Chuy,onyx,total,Total to pay = 125 pesos,Son ciento veinticinco pesos.,That's 125 pesos.
+chuy_tot_130.mp3,Don Chuy,onyx,total,Total to pay = 130 pesos,Son ciento treinta pesos.,That's 130 pesos.
+chuy_tot_135.mp3,Don Chuy,onyx,total,Total to pay = 135 pesos,Son ciento treinta y cinco pesos.,That's 135 pesos.
+chuy_tot_140.mp3,Don Chuy,onyx,total,Total to pay = 140 pesos,Son ciento cuarenta pesos.,That's 140 pesos.
+chuy_tot_145.mp3,Don Chuy,onyx,total,Total to pay = 145 pesos,Son ciento cuarenta y cinco pesos.,That's 145 pesos.
+chuy_tot_150.mp3,Don Chuy,onyx,total,Total to pay = 150 pesos,Son ciento cincuenta pesos.,That's 150 pesos.
+chuy_tot_155.mp3,Don Chuy,onyx,total,Total to pay = 155 pesos,Son ciento cincuenta y cinco pesos.,That's 155 pesos.
+chuy_tot_160.mp3,Don Chuy,onyx,total,Total to pay = 160 pesos,Son ciento sesenta pesos.,That's 160 pesos.
+chuy_tot_165.mp3,Don Chuy,onyx,total,Total to pay = 165 pesos,Son ciento sesenta y cinco pesos.,That's 165 pesos.
+chuy_tot_170.mp3,Don Chuy,onyx,total,Total to pay = 170 pesos,Son ciento setenta pesos.,That's 170 pesos.
+chuy_tot_175.mp3,Don Chuy,onyx,total,Total to pay = 175 pesos,Son ciento setenta y cinco pesos.,That's 175 pesos.
+chuy_tot_180.mp3,Don Chuy,onyx,total,Total to pay = 180 pesos,Son ciento ochenta pesos.,That's 180 pesos.
+chuy_tot_185.mp3,Don Chuy,onyx,total,Total to pay = 185 pesos,Son ciento ochenta y cinco pesos.,That's 185 pesos.
+chuy_tot_190.mp3,Don Chuy,onyx,total,Total to pay = 190 pesos,Son ciento noventa pesos.,That's 190 pesos.
+chuy_tot_195.mp3,Don Chuy,onyx,total,Total to pay = 195 pesos,Son ciento noventa y cinco pesos.,That's 195 pesos.
+chuy_tot_200.mp3,Don Chuy,onyx,total,Total to pay = 200 pesos,Son doscientos pesos.,That's 200 pesos.
+chuy_chg_5.mp3,Don Chuy,onyx,change,Change given = 5 pesos,Su cambio son cinco pesos. Gracias.,Your change is 5 pesos. Thank you.
+chuy_chg_10.mp3,Don Chuy,onyx,change,Change given = 10 pesos,Su cambio son diez pesos. Gracias.,Your change is 10 pesos. Thank you.
+chuy_chg_15.mp3,Don Chuy,onyx,change,Change given = 15 pesos,Su cambio son quince pesos. Gracias.,Your change is 15 pesos. Thank you.
+chuy_chg_20.mp3,Don Chuy,onyx,change,Change given = 20 pesos,Su cambio son veinte pesos. Gracias.,Your change is 20 pesos. Thank you.
+chuy_chg_25.mp3,Don Chuy,onyx,change,Change given = 25 pesos,Su cambio son veinticinco pesos. Gracias.,Your change is 25 pesos. Thank you.
+chuy_chg_30.mp3,Don Chuy,onyx,change,Change given = 30 pesos,Su cambio son treinta pesos. Gracias.,Your change is 30 pesos. Thank you.
+chuy_chg_35.mp3,Don Chuy,onyx,change,Change given = 35 pesos,Su cambio son treinta y cinco pesos. Gracias.,Your change is 35 pesos. Thank you.
+chuy_chg_40.mp3,Don Chuy,onyx,change,Change given = 40 pesos,Su cambio son cuarenta pesos. Gracias.,Your change is 40 pesos. Thank you.
+chuy_chg_45.mp3,Don Chuy,onyx,change,Change given = 45 pesos,Su cambio son cuarenta y cinco pesos. Gracias.,Your change is 45 pesos. Thank you.
+chuy_chg_50.mp3,Don Chuy,onyx,change,Change given = 50 pesos,Su cambio son cincuenta pesos. Gracias.,Your change is 50 pesos. Thank you.
+chuy_chg_55.mp3,Don Chuy,onyx,change,Change given = 55 pesos,Su cambio son cincuenta y cinco pesos. Gracias.,Your change is 55 pesos. Thank you.
+chuy_chg_60.mp3,Don Chuy,onyx,change,Change given = 60 pesos,Su cambio son sesenta pesos. Gracias.,Your change is 60 pesos. Thank you.
+chuy_chg_65.mp3,Don Chuy,onyx,change,Change given = 65 pesos,Su cambio son sesenta y cinco pesos. Gracias.,Your change is 65 pesos. Thank you.
+chuy_chg_70.mp3,Don Chuy,onyx,change,Change given = 70 pesos,Su cambio son setenta pesos. Gracias.,Your change is 70 pesos. Thank you.
+chuy_chg_75.mp3,Don Chuy,onyx,change,Change given = 75 pesos,Su cambio son setenta y cinco pesos. Gracias.,Your change is 75 pesos. Thank you.
+chuy_chg_80.mp3,Don Chuy,onyx,change,Change given = 80 pesos,Su cambio son ochenta pesos. Gracias.,Your change is 80 pesos. Thank you.
+chuy_chg_85.mp3,Don Chuy,onyx,change,Change given = 85 pesos,Su cambio son ochenta y cinco pesos. Gracias.,Your change is 85 pesos. Thank you.
+chuy_chg_90.mp3,Don Chuy,onyx,change,Change given = 90 pesos,Su cambio son noventa pesos. Gracias.,Your change is 90 pesos. Thank you.
+chuy_chg_95.mp3,Don Chuy,onyx,change,Change given = 95 pesos,Su cambio son noventa y cinco pesos. Gracias.,Your change is 95 pesos. Thank you.
+chuy_chg_100.mp3,Don Chuy,onyx,change,Change given = 100 pesos,Su cambio son cien pesos. Gracias.,Your change is 100 pesos. Thank you.
+chuy_chg_105.mp3,Don Chuy,onyx,change,Change given = 105 pesos,Su cambio son ciento cinco pesos. Gracias.,Your change is 105 pesos. Thank you.
+chuy_chg_110.mp3,Don Chuy,onyx,change,Change given = 110 pesos,Su cambio son ciento diez pesos. Gracias.,Your change is 110 pesos. Thank you.
+chuy_chg_115.mp3,Don Chuy,onyx,change,Change given = 115 pesos,Su cambio son ciento quince pesos. Gracias.,Your change is 115 pesos. Thank you.
+chuy_chg_120.mp3,Don Chuy,onyx,change,Change given = 120 pesos,Su cambio son ciento veinte pesos. Gracias.,Your change is 120 pesos. Thank you.
+chuy_chg_125.mp3,Don Chuy,onyx,change,Change given = 125 pesos,Su cambio son ciento veinticinco pesos. Gracias.,Your change is 125 pesos. Thank you.
+chuy_chg_130.mp3,Don Chuy,onyx,change,Change given = 130 pesos,Su cambio son ciento treinta pesos. Gracias.,Your change is 130 pesos. Thank you.
+chuy_chg_135.mp3,Don Chuy,onyx,change,Change given = 135 pesos,Su cambio son ciento treinta y cinco pesos. Gracias.,Your change is 135 pesos. Thank you.
+chuy_chg_140.mp3,Don Chuy,onyx,change,Change given = 140 pesos,Su cambio son ciento cuarenta pesos. Gracias.,Your change is 140 pesos. Thank you.
+chuy_chg_145.mp3,Don Chuy,onyx,change,Change given = 145 pesos,Su cambio son ciento cuarenta y cinco pesos. Gracias.,Your change is 145 pesos. Thank you.
+chuy_chg_150.mp3,Don Chuy,onyx,change,Change given = 150 pesos,Su cambio son ciento cincuenta pesos. Gracias.,Your change is 150 pesos. Thank you.
+chuy_chg_155.mp3,Don Chuy,onyx,change,Change given = 155 pesos,Su cambio son ciento cincuenta y cinco pesos. Gracias.,Your change is 155 pesos. Thank you.
+chuy_chg_160.mp3,Don Chuy,onyx,change,Change given = 160 pesos,Su cambio son ciento sesenta pesos. Gracias.,Your change is 160 pesos. Thank you.
+chuy_chg_165.mp3,Don Chuy,onyx,change,Change given = 165 pesos,Su cambio son ciento sesenta y cinco pesos. Gracias.,Your change is 165 pesos. Thank you.
+chuy_chg_170.mp3,Don Chuy,onyx,change,Change given = 170 pesos,Su cambio son ciento setenta pesos. Gracias.,Your change is 170 pesos. Thank you.
+chuy_chg_175.mp3,Don Chuy,onyx,change,Change given = 175 pesos,Su cambio son ciento setenta y cinco pesos. Gracias.,Your change is 175 pesos. Thank you.
+chuy_chg_180.mp3,Don Chuy,onyx,change,Change given = 180 pesos,Su cambio son ciento ochenta pesos. Gracias.,Your change is 180 pesos. Thank you.
+chuy_chg_185.mp3,Don Chuy,onyx,change,Change given = 185 pesos,Su cambio son ciento ochenta y cinco pesos. Gracias.,Your change is 185 pesos. Thank you.
+chuy_chg_190.mp3,Don Chuy,onyx,change,Change given = 190 pesos,Su cambio son ciento noventa pesos. Gracias.,Your change is 190 pesos. Thank you.
+chuy_chg_195.mp3,Don Chuy,onyx,change,Change given = 195 pesos,Su cambio son ciento noventa y cinco pesos. Gracias.,Your change is 195 pesos. Thank you.
+rosa_tot_5.mp3,Doña Rosa,coral,total,Total to pay = 5 pesos,¡Listo! Son cinco pesos.,Ready! That's 5 pesos.
+rosa_tot_10.mp3,Doña Rosa,coral,total,Total to pay = 10 pesos,¡Listo! Son diez pesos.,Ready! That's 10 pesos.
+rosa_tot_15.mp3,Doña Rosa,coral,total,Total to pay = 15 pesos,¡Listo! Son quince pesos.,Ready! That's 15 pesos.
+rosa_tot_20.mp3,Doña Rosa,coral,total,Total to pay = 20 pesos,¡Listo! Son veinte pesos.,Ready! That's 20 pesos.
+rosa_tot_25.mp3,Doña Rosa,coral,total,Total to pay = 25 pesos,¡Listo! Son veinticinco pesos.,Ready! That's 25 pesos.
+rosa_tot_30.mp3,Doña Rosa,coral,total,Total to pay = 30 pesos,¡Listo! Son treinta pesos.,Ready! That's 30 pesos.
+rosa_tot_35.mp3,Doña Rosa,coral,total,Total to pay = 35 pesos,¡Listo! Son treinta y cinco pesos.,Ready! That's 35 pesos.
+rosa_tot_40.mp3,Doña Rosa,coral,total,Total to pay = 40 pesos,¡Listo! Son cuarenta pesos.,Ready! That's 40 pesos.
+rosa_tot_45.mp3,Doña Rosa,coral,total,Total to pay = 45 pesos,¡Listo! Son cuarenta y cinco pesos.,Ready! That's 45 pesos.
+rosa_tot_50.mp3,Doña Rosa,coral,total,Total to pay = 50 pesos,¡Listo! Son cincuenta pesos.,Ready! That's 50 pesos.
+rosa_tot_55.mp3,Doña Rosa,coral,total,Total to pay = 55 pesos,¡Listo! Son cincuenta y cinco pesos.,Ready! That's 55 pesos.
+rosa_tot_60.mp3,Doña Rosa,coral,total,Total to pay = 60 pesos,¡Listo! Son sesenta pesos.,Ready! That's 60 pesos.
+rosa_tot_65.mp3,Doña Rosa,coral,total,Total to pay = 65 pesos,¡Listo! Son sesenta y cinco pesos.,Ready! That's 65 pesos.
+rosa_tot_70.mp3,Doña Rosa,coral,total,Total to pay = 70 pesos,¡Listo! Son setenta pesos.,Ready! That's 70 pesos.
+rosa_tot_75.mp3,Doña Rosa,coral,total,Total to pay = 75 pesos,¡Listo! Son setenta y cinco pesos.,Ready! That's 75 pesos.
+rosa_tot_80.mp3,Doña Rosa,coral,total,Total to pay = 80 pesos,¡Listo! Son ochenta pesos.,Ready! That's 80 pesos.
+rosa_tot_85.mp3,Doña Rosa,coral,total,Total to pay = 85 pesos,¡Listo! Son ochenta y cinco pesos.,Ready! That's 85 pesos.
+rosa_tot_90.mp3,Doña Rosa,coral,total,Total to pay = 90 pesos,¡Listo! Son noventa pesos.,Ready! That's 90 pesos.
+rosa_tot_95.mp3,Doña Rosa,coral,total,Total to pay = 95 pesos,¡Listo! Son noventa y cinco pesos.,Ready! That's 95 pesos.
+rosa_tot_100.mp3,Doña Rosa,coral,total,Total to pay = 100 pesos,¡Listo! Son cien pesos.,Ready! That's 100 pesos.
+rosa_tot_105.mp3,Doña Rosa,coral,total,Total to pay = 105 pesos,¡Listo! Son ciento cinco pesos.,Ready! That's 105 pesos.
+rosa_tot_110.mp3,Doña Rosa,coral,total,Total to pay = 110 pesos,¡Listo! Son ciento diez pesos.,Ready! That's 110 pesos.
+rosa_tot_115.mp3,Doña Rosa,coral,total,Total to pay = 115 pesos,¡Listo! Son ciento quince pesos.,Ready! That's 115 pesos.
+rosa_tot_120.mp3,Doña Rosa,coral,total,Total to pay = 120 pesos,¡Listo! Son ciento veinte pesos.,Ready! That's 120 pesos.
+rosa_tot_125.mp3,Doña Rosa,coral,total,Total to pay = 125 pesos,¡Listo! Son ciento veinticinco pesos.,Ready! That's 125 pesos.
+rosa_tot_130.mp3,Doña Rosa,coral,total,Total to pay = 130 pesos,¡Listo! Son ciento treinta pesos.,Ready! That's 130 pesos.
+rosa_tot_135.mp3,Doña Rosa,coral,total,Total to pay = 135 pesos,¡Listo! Son ciento treinta y cinco pesos.,Ready! That's 135 pesos.
+rosa_tot_140.mp3,Doña Rosa,coral,total,Total to pay = 140 pesos,¡Listo! Son ciento cuarenta pesos.,Ready! That's 140 pesos.
+rosa_tot_145.mp3,Doña Rosa,coral,total,Total to pay = 145 pesos,¡Listo! Son ciento cuarenta y cinco pesos.,Ready! That's 145 pesos.
+rosa_tot_150.mp3,Doña Rosa,coral,total,Total to pay = 150 pesos,¡Listo! Son ciento cincuenta pesos.,Ready! That's 150 pesos.
+rosa_tot_155.mp3,Doña Rosa,coral,total,Total to pay = 155 pesos,¡Listo! Son ciento cincuenta y cinco pesos.,Ready! That's 155 pesos.
+rosa_tot_160.mp3,Doña Rosa,coral,total,Total to pay = 160 pesos,¡Listo! Son ciento sesenta pesos.,Ready! That's 160 pesos.
+rosa_tot_165.mp3,Doña Rosa,coral,total,Total to pay = 165 pesos,¡Listo! Son ciento sesenta y cinco pesos.,Ready! That's 165 pesos.
+rosa_tot_170.mp3,Doña Rosa,coral,total,Total to pay = 170 pesos,¡Listo! Son ciento setenta pesos.,Ready! That's 170 pesos.
+rosa_tot_175.mp3,Doña Rosa,coral,total,Total to pay = 175 pesos,¡Listo! Son ciento setenta y cinco pesos.,Ready! That's 175 pesos.
+rosa_tot_180.mp3,Doña Rosa,coral,total,Total to pay = 180 pesos,¡Listo! Son ciento ochenta pesos.,Ready! That's 180 pesos.
+rosa_tot_185.mp3,Doña Rosa,coral,total,Total to pay = 185 pesos,¡Listo! Son ciento ochenta y cinco pesos.,Ready! That's 185 pesos.
+rosa_tot_190.mp3,Doña Rosa,coral,total,Total to pay = 190 pesos,¡Listo! Son ciento noventa pesos.,Ready! That's 190 pesos.
+rosa_tot_195.mp3,Doña Rosa,coral,total,Total to pay = 195 pesos,¡Listo! Son ciento noventa y cinco pesos.,Ready! That's 195 pesos.
+rosa_tot_200.mp3,Doña Rosa,coral,total,Total to pay = 200 pesos,¡Listo! Son doscientos pesos.,Ready! That's 200 pesos.
+rosa_chg_5.mp3,Doña Rosa,coral,change,Change given = 5 pesos,Aquí está su cambio: cinco pesos. ¡Gracias!,Here is your change: 5 pesos. Thank you!
+rosa_chg_10.mp3,Doña Rosa,coral,change,Change given = 10 pesos,Aquí está su cambio: diez pesos. ¡Gracias!,Here is your change: 10 pesos. Thank you!
+rosa_chg_15.mp3,Doña Rosa,coral,change,Change given = 15 pesos,Aquí está su cambio: quince pesos. ¡Gracias!,Here is your change: 15 pesos. Thank you!
+rosa_chg_20.mp3,Doña Rosa,coral,change,Change given = 20 pesos,Aquí está su cambio: veinte pesos. ¡Gracias!,Here is your change: 20 pesos. Thank you!
+rosa_chg_25.mp3,Doña Rosa,coral,change,Change given = 25 pesos,Aquí está su cambio: veinticinco pesos. ¡Gracias!,Here is your change: 25 pesos. Thank you!
+rosa_chg_30.mp3,Doña Rosa,coral,change,Change given = 30 pesos,Aquí está su cambio: treinta pesos. ¡Gracias!,Here is your change: 30 pesos. Thank you!
+rosa_chg_35.mp3,Doña Rosa,coral,change,Change given = 35 pesos,Aquí está su cambio: treinta y cinco pesos. ¡Gracias!,Here is your change: 35 pesos. Thank you!
+rosa_chg_40.mp3,Doña Rosa,coral,change,Change given = 40 pesos,Aquí está su cambio: cuarenta pesos. ¡Gracias!,Here is your change: 40 pesos. Thank you!
+rosa_chg_45.mp3,Doña Rosa,coral,change,Change given = 45 pesos,Aquí está su cambio: cuarenta y cinco pesos. ¡Gracias!,Here is your change: 45 pesos. Thank you!
+rosa_chg_50.mp3,Doña Rosa,coral,change,Change given = 50 pesos,Aquí está su cambio: cincuenta pesos. ¡Gracias!,Here is your change: 50 pesos. Thank you!
+rosa_chg_55.mp3,Doña Rosa,coral,change,Change given = 55 pesos,Aquí está su cambio: cincuenta y cinco pesos. ¡Gracias!,Here is your change: 55 pesos. Thank you!
+rosa_chg_60.mp3,Doña Rosa,coral,change,Change given = 60 pesos,Aquí está su cambio: sesenta pesos. ¡Gracias!,Here is your change: 60 pesos. Thank you!
+rosa_chg_65.mp3,Doña Rosa,coral,change,Change given = 65 pesos,Aquí está su cambio: sesenta y cinco pesos. ¡Gracias!,Here is your change: 65 pesos. Thank you!
+rosa_chg_70.mp3,Doña Rosa,coral,change,Change given = 70 pesos,Aquí está su cambio: setenta pesos. ¡Gracias!,Here is your change: 70 pesos. Thank you!
+rosa_chg_75.mp3,Doña Rosa,coral,change,Change given = 75 pesos,Aquí está su cambio: setenta y cinco pesos. ¡Gracias!,Here is your change: 75 pesos. Thank you!
+rosa_chg_80.mp3,Doña Rosa,coral,change,Change given = 80 pesos,Aquí está su cambio: ochenta pesos. ¡Gracias!,Here is your change: 80 pesos. Thank you!
+rosa_chg_85.mp3,Doña Rosa,coral,change,Change given = 85 pesos,Aquí está su cambio: ochenta y cinco pesos. ¡Gracias!,Here is your change: 85 pesos. Thank you!
+rosa_chg_90.mp3,Doña Rosa,coral,change,Change given = 90 pesos,Aquí está su cambio: noventa pesos. ¡Gracias!,Here is your change: 90 pesos. Thank you!
+rosa_chg_95.mp3,Doña Rosa,coral,change,Change given = 95 pesos,Aquí está su cambio: noventa y cinco pesos. ¡Gracias!,Here is your change: 95 pesos. Thank you!
+rosa_chg_100.mp3,Doña Rosa,coral,change,Change given = 100 pesos,Aquí está su cambio: cien pesos. ¡Gracias!,Here is your change: 100 pesos. Thank you!
+rosa_chg_105.mp3,Doña Rosa,coral,change,Change given = 105 pesos,Aquí está su cambio: ciento cinco pesos. ¡Gracias!,Here is your change: 105 pesos. Thank you!
+rosa_chg_110.mp3,Doña Rosa,coral,change,Change given = 110 pesos,Aquí está su cambio: ciento diez pesos. ¡Gracias!,Here is your change: 110 pesos. Thank you!
+rosa_chg_115.mp3,Doña Rosa,coral,change,Change given = 115 pesos,Aquí está su cambio: ciento quince pesos. ¡Gracias!,Here is your change: 115 pesos. Thank you!
+rosa_chg_120.mp3,Doña Rosa,coral,change,Change given = 120 pesos,Aquí está su cambio: ciento veinte pesos. ¡Gracias!,Here is your change: 120 pesos. Thank you!
+rosa_chg_125.mp3,Doña Rosa,coral,change,Change given = 125 pesos,Aquí está su cambio: ciento veinticinco pesos. ¡Gracias!,Here is your change: 125 pesos. Thank you!
+rosa_chg_130.mp3,Doña Rosa,coral,change,Change given = 130 pesos,Aquí está su cambio: ciento treinta pesos. ¡Gracias!,Here is your change: 130 pesos. Thank you!
+rosa_chg_135.mp3,Doña Rosa,coral,change,Change given = 135 pesos,Aquí está su cambio: ciento treinta y cinco pesos. ¡Gracias!,Here is your change: 135 pesos. Thank you!
+rosa_chg_140.mp3,Doña Rosa,coral,change,Change given = 140 pesos,Aquí está su cambio: ciento cuarenta pesos. ¡Gracias!,Here is your change: 140 pesos. Thank you!
+rosa_chg_145.mp3,Doña Rosa,coral,change,Change given = 145 pesos,Aquí está su cambio: ciento cuarenta y cinco pesos. ¡Gracias!,Here is your change: 145 pesos. Thank you!
+rosa_chg_150.mp3,Doña Rosa,coral,change,Change given = 150 pesos,Aquí está su cambio: ciento cincuenta pesos. ¡Gracias!,Here is your change: 150 pesos. Thank you!
+rosa_chg_155.mp3,Doña Rosa,coral,change,Change given = 155 pesos,Aquí está su cambio: ciento cincuenta y cinco pesos. ¡Gracias!,Here is your change: 155 pesos. Thank you!
+rosa_chg_160.mp3,Doña Rosa,coral,change,Change given = 160 pesos,Aquí está su cambio: ciento sesenta pesos. ¡Gracias!,Here is your change: 160 pesos. Thank you!
+rosa_chg_165.mp3,Doña Rosa,coral,change,Change given = 165 pesos,Aquí está su cambio: ciento sesenta y cinco pesos. ¡Gracias!,Here is your change: 165 pesos. Thank you!
+rosa_chg_170.mp3,Doña Rosa,coral,change,Change given = 170 pesos,Aquí está su cambio: ciento setenta pesos. ¡Gracias!,Here is your change: 170 pesos. Thank you!
+rosa_chg_175.mp3,Doña Rosa,coral,change,Change given = 175 pesos,Aquí está su cambio: ciento setenta y cinco pesos. ¡Gracias!,Here is your change: 175 pesos. Thank you!
+rosa_chg_180.mp3,Doña Rosa,coral,change,Change given = 180 pesos,Aquí está su cambio: ciento ochenta pesos. ¡Gracias!,Here is your change: 180 pesos. Thank you!
+rosa_chg_185.mp3,Doña Rosa,coral,change,Change given = 185 pesos,Aquí está su cambio: ciento ochenta y cinco pesos. ¡Gracias!,Here is your change: 185 pesos. Thank you!
+rosa_chg_190.mp3,Doña Rosa,coral,change,Change given = 190 pesos,Aquí está su cambio: ciento noventa pesos. ¡Gracias!,Here is your change: 190 pesos. Thank you!
+rosa_chg_195.mp3,Doña Rosa,coral,change,Change given = 195 pesos,Aquí está su cambio: ciento noventa y cinco pesos. ¡Gracias!,Here is your change: 195 pesos. Thank you!

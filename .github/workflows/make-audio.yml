@@ -1,0 +1,28 @@
+name: Make vendor audio
+# Run it by hand: Actions tab > Make vendor audio > Run workflow.
+# It asks OpenAI to read every vendor line that has no mp3 yet and saves the files in game/audio/.
+on:
+  workflow_dispatch:
+    inputs:
+      redo:
+        description: "Optional: line ids to remake even if they exist, separated by commas (example: lupe_greet_am,rosa_bye)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the audio
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          REDO: ${{ inputs.redo }}
+        run: python3 tools/make_audio.py --redo "$REDO"
+      - name: Save the mp3 files in the repository
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add game/audio
+          if git diff --cached --quiet; then echo "Nothing new to save."; else git commit -m "Add vendor audio" && git push; fi

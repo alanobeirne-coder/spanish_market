@@ -1,0 +1,3142 @@
+{
+ "cap": 200,
+ "bills": [
+  20,
+  50,
+  100,
+  200
+ ],
+ "billWords": {
+  "20": "veinte",
+  "50": "cincuenta",
+  "100": "cien",
+  "200": "doscientos"
+ },
+ "vendors": {
+  "lupe": {
+   "name": "Doña Lupe",
+   "stall": "Verduras",
+   "sign": "VERDURAS",
+   "voice": "sage",
+   "tone": "A cheerful, kind older woman.",
+   "skin": "#c68a5a",
+   "hair": "#5b4a42",
+   "look": "bun",
+   "apron": "#3f8f4a",
+   "awning": [
+    "#3f8f4a",
+    "#f6f1e3"
+   ],
+   "id": "lupe",
+   "instructions": "Speak Mexican Spanish as a friendly market vendor talking to a beginning student. Clear, natural, slightly slower than normal. Say prices and numbers very clearly. A cheerful, kind older woman."
+  },
+  "chuy": {
+   "name": "Don Chuy",
+   "stall": "Carnes y pescados",
+   "sign": "CARNES Y PESCADOS",
+   "voice": "onyx",
+   "tone": "A calm, warm middle-aged man with a deeper voice.",
+   "skin": "#b9784a",
+   "hair": "#2c2a2a",
+   "look": "hat",
+   "apron": "#e8e8ee",
+   "awning": [
+    "#b3262f",
+    "#f6f1e3"
+   ],
+   "id": "chuy",
+   "instructions": "Speak Mexican Spanish as a friendly market vendor talking to a beginning student. Clear, natural, slightly slower than normal. Say prices and numbers very clearly. A calm, warm middle-aged man with a deeper voice."
+  },
+  "rosa": {
+   "name": "Doña Rosa",
+   "stall": "Comida y bebidas",
+   "sign": "COMIDA Y BEBIDAS",
+   "voice": "coral",
+   "tone": "An energetic, upbeat woman.",
+   "skin": "#d29a6e",
+   "hair": "#2a1f1c",
+   "look": "scarf",
+   "apron": "#e2a02b",
+   "awning": [
+    "#e2a02b",
+    "#f6f1e3"
+   ],
+   "id": "rosa",
+   "instructions": "Speak Mexican Spanish as a friendly market vendor talking to a beginning student. Clear, natural, slightly slower than normal. Say prices and numbers very clearly. An energetic, upbeat woman."
+  }
+ },
+ "items": {
+  "tomates": {
+   "id": "tomates",
+   "v": "lupe",
+   "es": "tomates",
+   "en": "tomatoes",
+   "d": "los tomates",
+   "art": "tomato",
+   "price": 30,
+   "tag": "$30 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan los tomates?",
+   "askEn": "How much do the tomatoes cost?",
+   "where": "¿Dónde están los tomates?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de tomates",
+     "en": "half a kilo of tomatoes",
+     "price": 15
+    },
+    {
+     "k": "one",
+     "es": "un kilo de tomates",
+     "en": "one kilo of tomatoes",
+     "price": 30
+    },
+    {
+     "k": "two",
+     "es": "dos kilos de tomates",
+     "en": "two kilos of tomatoes",
+     "price": 60
+    }
+   ]
+  },
+  "cebollas": {
+   "id": "cebollas",
+   "v": "lupe",
+   "es": "cebollas",
+   "en": "onions",
+   "d": "las cebollas",
+   "art": "onion",
+   "price": 20,
+   "tag": "$20 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan las cebollas?",
+   "askEn": "How much do the onions cost?",
+   "where": "¿Dónde están las cebollas?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de cebollas",
+     "en": "half a kilo of onions",
+     "price": 10
+    },
+    {
+     "k": "one",
+     "es": "un kilo de cebollas",
+     "en": "one kilo of onions",
+     "price": 20
+    },
+    {
+     "k": "two",
+     "es": "dos kilos de cebollas",
+     "en": "two kilos of onions",
+     "price": 40
+    }
+   ]
+  },
+  "zanahorias": {
+   "id": "zanahorias",
+   "v": "lupe",
+   "es": "zanahorias",
+   "en": "carrots",
+   "d": "las zanahorias",
+   "art": "carrot",
+   "price": 20,
+   "tag": "$20 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan las zanahorias?",
+   "askEn": "How much do the carrots cost?",
+   "where": "¿Dónde están las zanahorias?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de zanahorias",
+     "en": "half a kilo of carrots",
+     "price": 10
+    },
+    {
+     "k": "one",
+     "es": "un kilo de zanahorias",
+     "en": "one kilo of carrots",
+     "price": 20
+    },
+    {
+     "k": "two",
+     "es": "dos kilos de zanahorias",
+     "en": "two kilos of carrots",
+     "price": 40
+    }
+   ]
+  },
+  "papas": {
+   "id": "papas",
+   "v": "lupe",
+   "es": "papas",
+   "en": "potatoes",
+   "d": "las papas",
+   "art": "potato",
+   "price": 30,
+   "tag": "$30 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan las papas?",
+   "askEn": "How much do the potatoes cost?",
+   "where": "¿Dónde están las papas?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de papas",
+     "en": "half a kilo of potatoes",
+     "price": 15
+    },
+    {
+     "k": "one",
+     "es": "un kilo de papas",
+     "en": "one kilo of potatoes",
+     "price": 30
+    },
+    {
+     "k": "two",
+     "es": "dos kilos de papas",
+     "en": "two kilos of potatoes",
+     "price": 60
+    }
+   ]
+  },
+  "limones": {
+   "id": "limones",
+   "v": "lupe",
+   "es": "limones",
+   "en": "limes",
+   "d": "los limones",
+   "art": "lime",
+   "price": 40,
+   "tag": "$40 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan los limones?",
+   "askEn": "How much do the limes cost?",
+   "where": "¿Dónde están los limones?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de limones",
+     "en": "half a kilo of limes",
+     "price": 20
+    },
+    {
+     "k": "one",
+     "es": "un kilo de limones",
+     "en": "one kilo of limes",
+     "price": 40
+    },
+    {
+     "k": "two",
+     "es": "dos kilos de limones",
+     "en": "two kilos of limes",
+     "price": 80
+    }
+   ]
+  },
+  "aguacates": {
+   "id": "aguacates",
+   "v": "lupe",
+   "es": "aguacates",
+   "en": "avocados",
+   "d": "los aguacates",
+   "art": "avocado",
+   "price": 60,
+   "tag": "$60 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan los aguacates?",
+   "askEn": "How much do the avocados cost?",
+   "where": "¿Dónde están los aguacates?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de aguacates",
+     "en": "half a kilo of avocados",
+     "price": 30
+    },
+    {
+     "k": "one",
+     "es": "un kilo de aguacates",
+     "en": "one kilo of avocados",
+     "price": 60
+    },
+    {
+     "k": "two",
+     "es": "dos kilos de aguacates",
+     "en": "two kilos of avocados",
+     "price": 120
+    }
+   ]
+  },
+  "pollo": {
+   "id": "pollo",
+   "v": "chuy",
+   "es": "pollo",
+   "en": "chicken",
+   "d": "el pollo",
+   "art": "chicken",
+   "price": 90,
+   "tag": "$90 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuesta el pollo?",
+   "askEn": "How much does the chicken cost?",
+   "where": "¿Dónde está el pollo?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de pollo",
+     "en": "half a kilo of chicken",
+     "price": 45
+    },
+    {
+     "k": "one",
+     "es": "un kilo de pollo",
+     "en": "one kilo of chicken",
+     "price": 90
+    },
+    {
+     "k": "two",
+     "es": "dos kilos de pollo",
+     "en": "two kilos of chicken",
+     "price": 180
+    }
+   ]
+  },
+  "res": {
+   "id": "res",
+   "v": "chuy",
+   "es": "carne de res",
+   "en": "beef",
+   "d": "la carne de res",
+   "art": "beef",
+   "price": 180,
+   "tag": "$180 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuesta la carne de res?",
+   "askEn": "How much does the beef cost?",
+   "where": "¿Dónde está la carne de res?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de carne de res",
+     "en": "half a kilo of beef",
+     "price": 90
+    },
+    {
+     "k": "one",
+     "es": "un kilo de carne de res",
+     "en": "one kilo of beef",
+     "price": 180
+    }
+   ]
+  },
+  "pescado": {
+   "id": "pescado",
+   "v": "chuy",
+   "es": "pescado",
+   "en": "fish",
+   "d": "el pescado",
+   "art": "fish",
+   "price": 140,
+   "tag": "$140 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuesta el pescado?",
+   "askEn": "How much does the fish cost?",
+   "where": "¿Dónde está el pescado?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de pescado",
+     "en": "half a kilo of fish",
+     "price": 70
+    },
+    {
+     "k": "one",
+     "es": "un kilo de pescado",
+     "en": "one kilo of fish",
+     "price": 140
+    }
+   ]
+  },
+  "camarones": {
+   "id": "camarones",
+   "v": "chuy",
+   "es": "camarones",
+   "en": "shrimp",
+   "d": "los camarones",
+   "art": "shrimp",
+   "price": 240,
+   "tag": "$240 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan los camarones?",
+   "askEn": "How much do the shrimp cost?",
+   "where": "¿Dónde están los camarones?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de camarones",
+     "en": "half a kilo of shrimp",
+     "price": 120
+    }
+   ]
+  },
+  "chuletas": {
+   "id": "chuletas",
+   "v": "chuy",
+   "es": "chuletas de cerdo",
+   "en": "pork chops",
+   "d": "las chuletas de cerdo",
+   "art": "chop",
+   "price": 120,
+   "tag": "$120 el kilo",
+   "unitEs": "el kilo",
+   "unitEn": "a kilo",
+   "ask": "¿Cuánto cuestan las chuletas de cerdo?",
+   "askEn": "How much do the pork chops cost?",
+   "where": "¿Dónde están las chuletas de cerdo?",
+   "qty": [
+    {
+     "k": "half",
+     "es": "medio kilo de chuletas de cerdo",
+     "en": "half a kilo of pork chops",
+     "price": 60
+    },
+    {
+     "k": "one",
+     "es": "un kilo de chuletas de cerdo",
+     "en": "one kilo of pork chops",
+     "price": 120
+    }
+   ]
+  },
+  "pastor": {
+   "id": "pastor",
+   "v": "rosa",
+   "es": "tacos al pastor",
+   "en": "tacos al pastor",
+   "d": "los tacos al pastor",
+   "art": "taco_pastor",
+   "price": 15,
+   "tag": "$15 cada uno",
+   "unitEs": "cada uno",
+   "unitEn": "each",
+   "ask": "¿Cuánto cuestan los tacos al pastor?",
+   "askEn": "How much do the tacos al pastor cost?",
+   "where": "¿Dónde están los tacos al pastor?",
+   "qty": [
+    {
+     "k": "t2",
+     "es": "dos tacos al pastor",
+     "en": "two tacos al pastor",
+     "price": 30
+    },
+    {
+     "k": "t3",
+     "es": "tres tacos al pastor",
+     "en": "three tacos al pastor",
+     "price": 45
+    },
+    {
+     "k": "t4",
+     "es": "cuatro tacos al pastor",
+     "en": "four tacos al pastor",
+     "price": 60
+    }
+   ]
+  },
+  "tpescado": {
+   "id": "tpescado",
+   "v": "rosa",
+   "es": "tacos de pescado",
+   "en": "fish tacos",
+   "d": "los tacos de pescado",
+   "art": "taco_fish",
+   "price": 25,
+   "tag": "$25 cada uno",
+   "unitEs": "cada uno",
+   "unitEn": "each",
+   "ask": "¿Cuánto cuestan los tacos de pescado?",
+   "askEn": "How much do the fish tacos cost?",
+   "where": "¿Dónde están los tacos de pescado?",
+   "qty": [
+    {
+     "k": "t2",
+     "es": "dos tacos de pescado",
+     "en": "two fish tacos",
+     "price": 50
+    },
+    {
+     "k": "t3",
+     "es": "tres tacos de pescado",
+     "en": "three fish tacos",
+     "price": 75
+    },
+    {
+     "k": "t4",
+     "es": "cuatro tacos de pescado",
+     "en": "four fish tacos",
+     "price": 100
+    }
+   ]
+  },
+  "tcamaron": {
+   "id": "tcamaron",
+   "v": "rosa",
+   "es": "tacos de camarón",
+   "en": "shrimp tacos",
+   "d": "los tacos de camarón",
+   "art": "taco_shrimp",
+   "price": 30,
+   "tag": "$30 cada uno",
+   "unitEs": "cada uno",
+   "unitEn": "each",
+   "ask": "¿Cuánto cuestan los tacos de camarón?",
+   "askEn": "How much do the shrimp tacos cost?",
+   "where": "¿Dónde están los tacos de camarón?",
+   "qty": [
+    {
+     "k": "t2",
+     "es": "dos tacos de camarón",
+     "en": "two shrimp tacos",
+     "price": 60
+    },
+    {
+     "k": "t3",
+     "es": "tres tacos de camarón",
+     "en": "three shrimp tacos",
+     "price": 90
+    },
+    {
+     "k": "t4",
+     "es": "cuatro tacos de camarón",
+     "en": "four shrimp tacos",
+     "price": 120
+    }
+   ]
+  },
+  "ceviche": {
+   "id": "ceviche",
+   "v": "rosa",
+   "es": "tostada de ceviche",
+   "en": "ceviche tostada",
+   "d": "la tostada de ceviche",
+   "art": "ceviche",
+   "price": 35,
+   "tag": "$35",
+   "unitEs": "",
+   "unitEn": "",
+   "ask": "¿Cuánto cuesta la tostada de ceviche?",
+   "askEn": "How much does the ceviche tostada cost?",
+   "where": "¿Dónde está la tostada de ceviche?",
+   "qty": [
+    {
+     "k": "c1",
+     "es": "una tostada de ceviche",
+     "en": "one ceviche tostada",
+     "price": 35
+    },
+    {
+     "k": "c2",
+     "es": "dos tostadas de ceviche",
+     "en": "two ceviche tostadas",
+     "price": 70
+    }
+   ]
+  },
+  "cafe": {
+   "id": "cafe",
+   "v": "rosa",
+   "es": "café",
+   "en": "coffee",
+   "d": "el café",
+   "art": "coffee",
+   "price": 20,
+   "tag": "$20",
+   "unitEs": "",
+   "unitEn": "",
+   "ask": "¿Cuánto cuesta el café?",
+   "askEn": "How much does the coffee cost?",
+   "where": "¿Dónde está el café?",
+   "qty": [
+    {
+     "k": "d1",
+     "es": "un café",
+     "en": "one coffee",
+     "price": 20
+    },
+    {
+     "k": "d2",
+     "es": "dos cafés",
+     "en": "two coffees",
+     "price": 40
+    }
+   ]
+  },
+  "limonada": {
+   "id": "limonada",
+   "v": "rosa",
+   "es": "limonada",
+   "en": "lemonade",
+   "d": "la limonada",
+   "art": "lemonade",
+   "price": 20,
+   "tag": "$20",
+   "unitEs": "",
+   "unitEn": "",
+   "ask": "¿Cuánto cuesta la limonada?",
+   "askEn": "How much does the lemonade cost?",
+   "where": "¿Dónde está la limonada?",
+   "qty": [
+    {
+     "k": "d1",
+     "es": "una limonada",
+     "en": "one lemonade",
+     "price": 20
+    },
+    {
+     "k": "d2",
+     "es": "dos limonadas",
+     "en": "two lemonades",
+     "price": 40
+    }
+   ]
+  },
+  "agua": {
+   "id": "agua",
+   "v": "rosa",
+   "es": "agua",
+   "en": "water",
+   "d": "el agua",
+   "art": "water",
+   "price": 15,
+   "tag": "$15",
+   "unitEs": "",
+   "unitEn": "",
+   "ask": "¿Cuánto cuesta el agua?",
+   "askEn": "How much does the water cost?",
+   "where": "¿Dónde está el agua?",
+   "qty": [
+    {
+     "k": "d1",
+     "es": "un agua",
+     "en": "one water",
+     "price": 15
+    },
+    {
+     "k": "d2",
+     "es": "dos aguas",
+     "en": "two waters",
+     "price": 30
+    }
+   ]
+  },
+  "jnaranja": {
+   "id": "jnaranja",
+   "v": "rosa",
+   "es": "jugo de naranja",
+   "en": "orange juice",
+   "d": "el jugo de naranja",
+   "art": "oj",
+   "price": 25,
+   "tag": "$25",
+   "unitEs": "",
+   "unitEn": "",
+   "ask": "¿Cuánto cuesta el jugo de naranja?",
+   "askEn": "How much does the orange juice cost?",
+   "where": "¿Dónde está el jugo de naranja?",
+   "qty": [
+    {
+     "k": "d1",
+     "es": "un jugo de naranja",
+     "en": "one orange juice",
+     "price": 25
+    },
+    {
+     "k": "d2",
+     "es": "dos jugos de naranja",
+     "en": "two orange juices",
+     "price": 50
+    }
+   ]
+  },
+  "jmango": {
+   "id": "jmango",
+   "v": "rosa",
+   "es": "jugo de mango",
+   "en": "mango juice",
+   "d": "el jugo de mango",
+   "art": "mango",
+   "price": 30,
+   "tag": "$30",
+   "unitEs": "",
+   "unitEn": "",
+   "ask": "¿Cuánto cuesta el jugo de mango?",
+   "askEn": "How much does the mango juice cost?",
+   "where": "¿Dónde está el jugo de mango?",
+   "qty": [
+    {
+     "k": "d1",
+     "es": "un jugo de mango",
+     "en": "one mango juice",
+     "price": 30
+    },
+    {
+     "k": "d2",
+     "es": "dos jugos de mango",
+     "en": "two mango juices",
+     "price": 60
+    }
+   ]
+  }
+ },
+ "lines": {
+  "lupe_greet_am": {
+   "v": "lupe",
+   "kind": "vendor",
+   "es": "¡Buenos días! Pase, pase.",
+   "en": "Good morning! Come in, come in.",
+   "sit": "Vendor greets you (morning missions)"
+  },
+  "lupe_greet_pm": {
+   "v": "lupe",
+   "kind": "vendor",
+   "es": "¡Buenas tardes! Pase, pase.",
+   "en": "Good afternoon! Come in, come in.",
+   "sit": "Vendor greets you (afternoon missions)"
+  },
+  "lupe_ask": {
+   "v": "lupe",
+   "kind": "vendor",
+   "es": "¿Qué va a llevar hoy?",
+   "en": "What are you going to take today?",
+   "sit": "Vendor asks what you want"
+  },
+  "lupe_more": {
+   "v": "lupe",
+   "kind": "vendor",
+   "es": "¿Algo más?",
+   "en": "Anything else?",
+   "sit": "Vendor asks if you want anything else"
+  },
+  "lupe_pardon": {
+   "v": "lupe",
+   "kind": "vendor",
+   "es": "¿Perdón? No entiendo.",
+   "en": "Excuse me? I don't understand.",
+   "sit": "Vendor did not understand (you picked a wrong answer)"
+  },
+  "lupe_exact": {
+   "v": "lupe",
+   "kind": "vendor",
+   "es": "Es exacto. ¡Muchas gracias!",
+   "en": "That's exact. Thank you very much!",
+   "sit": "You paid the exact amount"
+  },
+  "lupe_bye": {
+   "v": "lupe",
+   "kind": "vendor",
+   "es": "¡Gracias! Hasta luego. Que tenga buen día.",
+   "en": "Thanks! See you later. Have a nice day.",
+   "sit": "Vendor says goodbye"
+  },
+  "chuy_greet_am": {
+   "v": "chuy",
+   "kind": "vendor",
+   "es": "¡Buenos días! Bienvenido.",
+   "en": "Good morning! Welcome.",
+   "sit": "Vendor greets you (morning missions)"
+  },
+  "chuy_greet_pm": {
+   "v": "chuy",
+   "kind": "vendor",
+   "es": "¡Buenas tardes! Bienvenido.",
+   "en": "Good afternoon! Welcome.",
+   "sit": "Vendor greets you (afternoon missions)"
+  },
+  "chuy_ask": {
+   "v": "chuy",
+   "kind": "vendor",
+   "es": "Dígame, ¿qué necesita?",
+   "en": "Tell me, what do you need?",
+   "sit": "Vendor asks what you want"
+  },
+  "chuy_more": {
+   "v": "chuy",
+   "kind": "vendor",
+   "es": "¿Necesita algo más?",
+   "en": "Do you need anything else?",
+   "sit": "Vendor asks if you want anything else"
+  },
+  "chuy_pardon": {
+   "v": "chuy",
+   "kind": "vendor",
+   "es": "¿Cómo? ¿Puede repetir, por favor?",
+   "en": "What? Can you repeat that, please?",
+   "sit": "Vendor did not understand (you picked a wrong answer)"
+  },
+  "chuy_exact": {
+   "v": "chuy",
+   "kind": "vendor",
+   "es": "Exacto. Gracias.",
+   "en": "Exact. Thank you.",
+   "sit": "You paid the exact amount"
+  },
+  "chuy_bye": {
+   "v": "chuy",
+   "kind": "vendor",
+   "es": "Gracias. ¡Hasta pronto!",
+   "en": "Thanks. See you soon!",
+   "sit": "Vendor says goodbye"
+  },
+  "rosa_greet_am": {
+   "v": "rosa",
+   "kind": "vendor",
+   "es": "¡Hola! ¡Buenos días!",
+   "en": "Hi! Good morning!",
+   "sit": "Vendor greets you (morning missions)"
+  },
+  "rosa_greet_pm": {
+   "v": "rosa",
+   "kind": "vendor",
+   "es": "¡Hola! ¡Buenas tardes!",
+   "en": "Hi! Good afternoon!",
+   "sit": "Vendor greets you (afternoon missions)"
+  },
+  "rosa_ask": {
+   "v": "rosa",
+   "kind": "vendor",
+   "es": "¿Qué quiere comer hoy?",
+   "en": "What do you want to eat today?",
+   "sit": "Vendor asks what you want"
+  },
+  "rosa_more": {
+   "v": "rosa",
+   "kind": "vendor",
+   "es": "¿Quiere algo más?",
+   "en": "Do you want anything else?",
+   "sit": "Vendor asks if you want anything else"
+  },
+  "rosa_pardon": {
+   "v": "rosa",
+   "kind": "vendor",
+   "es": "¿Perdón? ¿Qué dice?",
+   "en": "Excuse me? What did you say?",
+   "sit": "Vendor did not understand (you picked a wrong answer)"
+  },
+  "rosa_exact": {
+   "v": "rosa",
+   "kind": "vendor",
+   "es": "¡Justo! Muchas gracias.",
+   "en": "Just right! Thanks a lot.",
+   "sit": "You paid the exact amount"
+  },
+  "rosa_bye": {
+   "v": "rosa",
+   "kind": "vendor",
+   "es": "¡Buen provecho! Hasta luego.",
+   "en": "Enjoy your food! See you later.",
+   "sit": "Vendor says goodbye"
+  },
+  "lupe_price_tomates": {
+   "v": "lupe",
+   "kind": "price",
+   "es": "Los tomates cuestan treinta pesos el kilo.",
+   "en": "The tomatoes cost 30 pesos a kilo.",
+   "sit": "You ask how much tomatoes cost"
+  },
+  "lupe_ok_tomates_half": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de tomates. ¡Están muy frescos!",
+   "en": "All right, half a kilo of tomatoes. They're very fresh!",
+   "sit": "You order half a kilo of tomatoes (confirmation + comment about the item)"
+  },
+  "lupe_ok_tomates_one": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de tomates. ¡Están muy frescos!",
+   "en": "All right, one kilo of tomatoes. They're very fresh!",
+   "sit": "You order one kilo of tomatoes (confirmation + comment about the item)"
+  },
+  "lupe_ok_tomates_two": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, dos kilos de tomates. ¡Están muy frescos!",
+   "en": "All right, two kilos of tomatoes. They're very fresh!",
+   "sit": "You order two kilos of tomatoes (confirmation + comment about the item)"
+  },
+  "lupe_price_cebollas": {
+   "v": "lupe",
+   "kind": "price",
+   "es": "Las cebollas cuestan veinte pesos el kilo.",
+   "en": "The onions cost 20 pesos a kilo.",
+   "sit": "You ask how much onions cost"
+  },
+  "lupe_ok_cebollas_half": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de cebollas. ¡Son del campo!",
+   "en": "All right, half a kilo of onions. They're from the countryside!",
+   "sit": "You order half a kilo of onions (confirmation + comment about the item)"
+  },
+  "lupe_ok_cebollas_one": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de cebollas. ¡Son del campo!",
+   "en": "All right, one kilo of onions. They're from the countryside!",
+   "sit": "You order one kilo of onions (confirmation + comment about the item)"
+  },
+  "lupe_ok_cebollas_two": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, dos kilos de cebollas. ¡Son del campo!",
+   "en": "All right, two kilos of onions. They're from the countryside!",
+   "sit": "You order two kilos of onions (confirmation + comment about the item)"
+  },
+  "lupe_price_zanahorias": {
+   "v": "lupe",
+   "kind": "price",
+   "es": "Las zanahorias cuestan veinte pesos el kilo.",
+   "en": "The carrots cost 20 pesos a kilo.",
+   "sit": "You ask how much carrots cost"
+  },
+  "lupe_ok_zanahorias_half": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de zanahorias. ¡Están muy dulces!",
+   "en": "All right, half a kilo of carrots. They're very sweet!",
+   "sit": "You order half a kilo of carrots (confirmation + comment about the item)"
+  },
+  "lupe_ok_zanahorias_one": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de zanahorias. ¡Están muy dulces!",
+   "en": "All right, one kilo of carrots. They're very sweet!",
+   "sit": "You order one kilo of carrots (confirmation + comment about the item)"
+  },
+  "lupe_ok_zanahorias_two": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, dos kilos de zanahorias. ¡Están muy dulces!",
+   "en": "All right, two kilos of carrots. They're very sweet!",
+   "sit": "You order two kilos of carrots (confirmation + comment about the item)"
+  },
+  "lupe_price_papas": {
+   "v": "lupe",
+   "kind": "price",
+   "es": "Las papas cuestan treinta pesos el kilo.",
+   "en": "The potatoes cost 30 pesos a kilo.",
+   "sit": "You ask how much potatoes cost"
+  },
+  "lupe_ok_papas_half": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de papas. ¡Son perfectas para una sopa!",
+   "en": "All right, half a kilo of potatoes. They're perfect for a soup!",
+   "sit": "You order half a kilo of potatoes (confirmation + comment about the item)"
+  },
+  "lupe_ok_papas_one": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de papas. ¡Son perfectas para una sopa!",
+   "en": "All right, one kilo of potatoes. They're perfect for a soup!",
+   "sit": "You order one kilo of potatoes (confirmation + comment about the item)"
+  },
+  "lupe_ok_papas_two": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, dos kilos de papas. ¡Son perfectas para una sopa!",
+   "en": "All right, two kilos of potatoes. They're perfect for a soup!",
+   "sit": "You order two kilos of potatoes (confirmation + comment about the item)"
+  },
+  "lupe_price_limones": {
+   "v": "lupe",
+   "kind": "price",
+   "es": "Los limones cuestan cuarenta pesos el kilo.",
+   "en": "The limes cost 40 pesos a kilo.",
+   "sit": "You ask how much limes cost"
+  },
+  "lupe_ok_limones_half": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de limones. ¡Están muy jugosos!",
+   "en": "All right, half a kilo of limes. They're very juicy!",
+   "sit": "You order half a kilo of limes (confirmation + comment about the item)"
+  },
+  "lupe_ok_limones_one": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de limones. ¡Están muy jugosos!",
+   "en": "All right, one kilo of limes. They're very juicy!",
+   "sit": "You order one kilo of limes (confirmation + comment about the item)"
+  },
+  "lupe_ok_limones_two": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, dos kilos de limones. ¡Están muy jugosos!",
+   "en": "All right, two kilos of limes. They're very juicy!",
+   "sit": "You order two kilos of limes (confirmation + comment about the item)"
+  },
+  "lupe_price_aguacates": {
+   "v": "lupe",
+   "kind": "price",
+   "es": "Los aguacates cuestan sesenta pesos el kilo.",
+   "en": "The avocados cost 60 pesos a kilo.",
+   "sit": "You ask how much avocados cost"
+  },
+  "lupe_ok_aguacates_half": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de aguacates. ¡Están maduros!",
+   "en": "All right, half a kilo of avocados. They're ripe!",
+   "sit": "You order half a kilo of avocados (confirmation + comment about the item)"
+  },
+  "lupe_ok_aguacates_one": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de aguacates. ¡Están maduros!",
+   "en": "All right, one kilo of avocados. They're ripe!",
+   "sit": "You order one kilo of avocados (confirmation + comment about the item)"
+  },
+  "lupe_ok_aguacates_two": {
+   "v": "lupe",
+   "kind": "confirm",
+   "es": "Muy bien, dos kilos de aguacates. ¡Están maduros!",
+   "en": "All right, two kilos of avocados. They're ripe!",
+   "sit": "You order two kilos of avocados (confirmation + comment about the item)"
+  },
+  "chuy_price_pollo": {
+   "v": "chuy",
+   "kind": "price",
+   "es": "El pollo cuesta noventa pesos el kilo.",
+   "en": "The chicken costs 90 pesos a kilo.",
+   "sit": "You ask how much chicken cost"
+  },
+  "chuy_ok_pollo_half": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de pollo. Es pollo fresco de hoy.",
+   "en": "All right, half a kilo of chicken. It's fresh chicken from today.",
+   "sit": "You order half a kilo of chicken (confirmation + comment about the item)"
+  },
+  "chuy_ok_pollo_one": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de pollo. Es pollo fresco de hoy.",
+   "en": "All right, one kilo of chicken. It's fresh chicken from today.",
+   "sit": "You order one kilo of chicken (confirmation + comment about the item)"
+  },
+  "chuy_ok_pollo_two": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, dos kilos de pollo. Es pollo fresco de hoy.",
+   "en": "All right, two kilos of chicken. It's fresh chicken from today.",
+   "sit": "You order two kilos of chicken (confirmation + comment about the item)"
+  },
+  "chuy_price_res": {
+   "v": "chuy",
+   "kind": "price",
+   "es": "La carne de res cuesta ciento ochenta pesos el kilo.",
+   "en": "The beef costs 180 pesos a kilo.",
+   "sit": "You ask how much beef cost"
+  },
+  "chuy_ok_res_half": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de carne de res. Es carne de primera.",
+   "en": "All right, half a kilo of beef. It's top-quality meat.",
+   "sit": "You order half a kilo of beef (confirmation + comment about the item)"
+  },
+  "chuy_ok_res_one": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de carne de res. Es carne de primera.",
+   "en": "All right, one kilo of beef. It's top-quality meat.",
+   "sit": "You order one kilo of beef (confirmation + comment about the item)"
+  },
+  "chuy_price_pescado": {
+   "v": "chuy",
+   "kind": "price",
+   "es": "El pescado cuesta ciento cuarenta pesos el kilo.",
+   "en": "The fish costs 140 pesos a kilo.",
+   "sit": "You ask how much fish cost"
+  },
+  "chuy_ok_pescado_half": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de pescado. El pescado llegó esta mañana.",
+   "en": "All right, half a kilo of fish. The fish arrived this morning.",
+   "sit": "You order half a kilo of fish (confirmation + comment about the item)"
+  },
+  "chuy_ok_pescado_one": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de pescado. El pescado llegó esta mañana.",
+   "en": "All right, one kilo of fish. The fish arrived this morning.",
+   "sit": "You order one kilo of fish (confirmation + comment about the item)"
+  },
+  "chuy_price_camarones": {
+   "v": "chuy",
+   "kind": "price",
+   "es": "Los camarones cuestan doscientos cuarenta pesos el kilo.",
+   "en": "The shrimp cost 240 pesos a kilo.",
+   "sit": "You ask how much shrimp cost"
+  },
+  "chuy_ok_camarones_half": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de camarones. Los camarones están muy frescos.",
+   "en": "All right, half a kilo of shrimp. The shrimp are very fresh.",
+   "sit": "You order half a kilo of shrimp (confirmation + comment about the item)"
+  },
+  "chuy_price_chuletas": {
+   "v": "chuy",
+   "kind": "price",
+   "es": "Las chuletas de cerdo cuestan ciento veinte pesos el kilo.",
+   "en": "The pork chops cost 120 pesos a kilo.",
+   "sit": "You ask how much pork chops cost"
+  },
+  "chuy_ok_chuletas_half": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, medio kilo de chuletas de cerdo. Están muy buenas.",
+   "en": "All right, half a kilo of pork chops. They're very good.",
+   "sit": "You order half a kilo of pork chops (confirmation + comment about the item)"
+  },
+  "chuy_ok_chuletas_one": {
+   "v": "chuy",
+   "kind": "confirm",
+   "es": "Muy bien, un kilo de chuletas de cerdo. Están muy buenas.",
+   "en": "All right, one kilo of pork chops. They're very good.",
+   "sit": "You order one kilo of pork chops (confirmation + comment about the item)"
+  },
+  "rosa_price_pastor": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "Los tacos al pastor cuestan quince pesos cada uno.",
+   "en": "The tacos al pastor cost 15 pesos each.",
+   "sit": "You ask how much tacos al pastor cost"
+  },
+  "rosa_ok_pastor_t2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos tacos al pastor. ¡Están recién hechos!",
+   "en": "All right, two tacos al pastor. They're freshly made!",
+   "sit": "You order two tacos al pastor (confirmation + comment about the item)"
+  },
+  "rosa_ok_pastor_t3": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, tres tacos al pastor. ¡Están recién hechos!",
+   "en": "All right, three tacos al pastor. They're freshly made!",
+   "sit": "You order three tacos al pastor (confirmation + comment about the item)"
+  },
+  "rosa_ok_pastor_t4": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, cuatro tacos al pastor. ¡Están recién hechos!",
+   "en": "All right, four tacos al pastor. They're freshly made!",
+   "sit": "You order four tacos al pastor (confirmation + comment about the item)"
+  },
+  "rosa_price_tpescado": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "Los tacos de pescado cuestan veinticinco pesos cada uno.",
+   "en": "The fish tacos cost 25 pesos each.",
+   "sit": "You ask how much fish tacos cost"
+  },
+  "rosa_ok_tpescado_t2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos tacos de pescado. ¡Son mi especialidad!",
+   "en": "All right, two fish tacos. They're my specialty!",
+   "sit": "You order two fish tacos (confirmation + comment about the item)"
+  },
+  "rosa_ok_tpescado_t3": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, tres tacos de pescado. ¡Son mi especialidad!",
+   "en": "All right, three fish tacos. They're my specialty!",
+   "sit": "You order three fish tacos (confirmation + comment about the item)"
+  },
+  "rosa_ok_tpescado_t4": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, cuatro tacos de pescado. ¡Son mi especialidad!",
+   "en": "All right, four fish tacos. They're my specialty!",
+   "sit": "You order four fish tacos (confirmation + comment about the item)"
+  },
+  "rosa_price_tcamaron": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "Los tacos de camarón cuestan treinta pesos cada uno.",
+   "en": "The shrimp tacos cost 30 pesos each.",
+   "sit": "You ask how much shrimp tacos cost"
+  },
+  "rosa_ok_tcamaron_t2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos tacos de camarón. ¡Son los favoritos de todos!",
+   "en": "All right, two shrimp tacos. They're everyone's favorites!",
+   "sit": "You order two shrimp tacos (confirmation + comment about the item)"
+  },
+  "rosa_ok_tcamaron_t3": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, tres tacos de camarón. ¡Son los favoritos de todos!",
+   "en": "All right, three shrimp tacos. They're everyone's favorites!",
+   "sit": "You order three shrimp tacos (confirmation + comment about the item)"
+  },
+  "rosa_ok_tcamaron_t4": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, cuatro tacos de camarón. ¡Son los favoritos de todos!",
+   "en": "All right, four shrimp tacos. They're everyone's favorites!",
+   "sit": "You order four shrimp tacos (confirmation + comment about the item)"
+  },
+  "rosa_price_ceviche": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "La tostada de ceviche cuesta treinta y cinco pesos.",
+   "en": "The ceviche tostada costs 35 pesos.",
+   "sit": "You ask how much ceviche tostada cost"
+  },
+  "rosa_ok_ceviche_c1": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, una tostada de ceviche. El ceviche es muy fresco.",
+   "en": "All right, one ceviche tostada. The ceviche is very fresh.",
+   "sit": "You order one ceviche tostada (confirmation + comment about the item)"
+  },
+  "rosa_ok_ceviche_c2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos tostadas de ceviche. El ceviche es muy fresco.",
+   "en": "All right, two ceviche tostadas. The ceviche is very fresh.",
+   "sit": "You order two ceviche tostadas (confirmation + comment about the item)"
+  },
+  "rosa_price_cafe": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "El café cuesta veinte pesos.",
+   "en": "The coffee costs 20 pesos.",
+   "sit": "You ask how much coffee cost"
+  },
+  "rosa_ok_cafe_d1": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, un café. El café está caliente.",
+   "en": "All right, one coffee. The coffee is hot.",
+   "sit": "You order one coffee (confirmation + comment about the item)"
+  },
+  "rosa_ok_cafe_d2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos cafés. El café está caliente.",
+   "en": "All right, two coffees. The coffee is hot.",
+   "sit": "You order two coffees (confirmation + comment about the item)"
+  },
+  "rosa_price_limonada": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "La limonada cuesta veinte pesos.",
+   "en": "The lemonade costs 20 pesos.",
+   "sit": "You ask how much lemonade cost"
+  },
+  "rosa_ok_limonada_d1": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, una limonada. La limonada está muy fría.",
+   "en": "All right, one lemonade. The lemonade is very cold.",
+   "sit": "You order one lemonade (confirmation + comment about the item)"
+  },
+  "rosa_ok_limonada_d2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos limonadas. La limonada está muy fría.",
+   "en": "All right, two lemonades. The lemonade is very cold.",
+   "sit": "You order two lemonades (confirmation + comment about the item)"
+  },
+  "rosa_price_agua": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "El agua cuesta quince pesos.",
+   "en": "The water costs 15 pesos.",
+   "sit": "You ask how much water cost"
+  },
+  "rosa_ok_agua_d1": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, un agua. El agua está fría.",
+   "en": "All right, one water. The water is cold.",
+   "sit": "You order one water (confirmation + comment about the item)"
+  },
+  "rosa_ok_agua_d2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos aguas. El agua está fría.",
+   "en": "All right, two waters. The water is cold.",
+   "sit": "You order two waters (confirmation + comment about the item)"
+  },
+  "rosa_price_jnaranja": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "El jugo de naranja cuesta veinticinco pesos.",
+   "en": "The orange juice costs 25 pesos.",
+   "sit": "You ask how much orange juice cost"
+  },
+  "rosa_ok_jnaranja_d1": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, un jugo de naranja. Es jugo natural.",
+   "en": "All right, one orange juice. It's natural juice.",
+   "sit": "You order one orange juice (confirmation + comment about the item)"
+  },
+  "rosa_ok_jnaranja_d2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos jugos de naranja. Es jugo natural.",
+   "en": "All right, two orange juices. It's natural juice.",
+   "sit": "You order two orange juices (confirmation + comment about the item)"
+  },
+  "rosa_price_jmango": {
+   "v": "rosa",
+   "kind": "price",
+   "es": "El jugo de mango cuesta treinta pesos.",
+   "en": "The mango juice costs 30 pesos.",
+   "sit": "You ask how much mango juice cost"
+  },
+  "rosa_ok_jmango_d1": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, un jugo de mango. Es jugo natural.",
+   "en": "All right, one mango juice. It's natural juice.",
+   "sit": "You order one mango juice (confirmation + comment about the item)"
+  },
+  "rosa_ok_jmango_d2": {
+   "v": "rosa",
+   "kind": "confirm",
+   "es": "Muy bien, dos jugos de mango. Es jugo natural.",
+   "en": "All right, two mango juices. It's natural juice.",
+   "sit": "You order two mango juices (confirmation + comment about the item)"
+  },
+  "lupe_tot_5": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son cinco pesos.",
+   "en": "All right. That's 5 pesos in total.",
+   "sit": "Total to pay = 5 pesos"
+  },
+  "lupe_tot_10": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son diez pesos.",
+   "en": "All right. That's 10 pesos in total.",
+   "sit": "Total to pay = 10 pesos"
+  },
+  "lupe_tot_15": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son quince pesos.",
+   "en": "All right. That's 15 pesos in total.",
+   "sit": "Total to pay = 15 pesos"
+  },
+  "lupe_tot_20": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son veinte pesos.",
+   "en": "All right. That's 20 pesos in total.",
+   "sit": "Total to pay = 20 pesos"
+  },
+  "lupe_tot_25": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son veinticinco pesos.",
+   "en": "All right. That's 25 pesos in total.",
+   "sit": "Total to pay = 25 pesos"
+  },
+  "lupe_tot_30": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son treinta pesos.",
+   "en": "All right. That's 30 pesos in total.",
+   "sit": "Total to pay = 30 pesos"
+  },
+  "lupe_tot_35": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son treinta y cinco pesos.",
+   "en": "All right. That's 35 pesos in total.",
+   "sit": "Total to pay = 35 pesos"
+  },
+  "lupe_tot_40": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son cuarenta pesos.",
+   "en": "All right. That's 40 pesos in total.",
+   "sit": "Total to pay = 40 pesos"
+  },
+  "lupe_tot_45": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son cuarenta y cinco pesos.",
+   "en": "All right. That's 45 pesos in total.",
+   "sit": "Total to pay = 45 pesos"
+  },
+  "lupe_tot_50": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son cincuenta pesos.",
+   "en": "All right. That's 50 pesos in total.",
+   "sit": "Total to pay = 50 pesos"
+  },
+  "lupe_tot_55": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son cincuenta y cinco pesos.",
+   "en": "All right. That's 55 pesos in total.",
+   "sit": "Total to pay = 55 pesos"
+  },
+  "lupe_tot_60": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son sesenta pesos.",
+   "en": "All right. That's 60 pesos in total.",
+   "sit": "Total to pay = 60 pesos"
+  },
+  "lupe_tot_65": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son sesenta y cinco pesos.",
+   "en": "All right. That's 65 pesos in total.",
+   "sit": "Total to pay = 65 pesos"
+  },
+  "lupe_tot_70": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son setenta pesos.",
+   "en": "All right. That's 70 pesos in total.",
+   "sit": "Total to pay = 70 pesos"
+  },
+  "lupe_tot_75": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son setenta y cinco pesos.",
+   "en": "All right. That's 75 pesos in total.",
+   "sit": "Total to pay = 75 pesos"
+  },
+  "lupe_tot_80": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ochenta pesos.",
+   "en": "All right. That's 80 pesos in total.",
+   "sit": "Total to pay = 80 pesos"
+  },
+  "lupe_tot_85": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ochenta y cinco pesos.",
+   "en": "All right. That's 85 pesos in total.",
+   "sit": "Total to pay = 85 pesos"
+  },
+  "lupe_tot_90": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son noventa pesos.",
+   "en": "All right. That's 90 pesos in total.",
+   "sit": "Total to pay = 90 pesos"
+  },
+  "lupe_tot_95": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son noventa y cinco pesos.",
+   "en": "All right. That's 95 pesos in total.",
+   "sit": "Total to pay = 95 pesos"
+  },
+  "lupe_tot_100": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son cien pesos.",
+   "en": "All right. That's 100 pesos in total.",
+   "sit": "Total to pay = 100 pesos"
+  },
+  "lupe_tot_105": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento cinco pesos.",
+   "en": "All right. That's 105 pesos in total.",
+   "sit": "Total to pay = 105 pesos"
+  },
+  "lupe_tot_110": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento diez pesos.",
+   "en": "All right. That's 110 pesos in total.",
+   "sit": "Total to pay = 110 pesos"
+  },
+  "lupe_tot_115": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento quince pesos.",
+   "en": "All right. That's 115 pesos in total.",
+   "sit": "Total to pay = 115 pesos"
+  },
+  "lupe_tot_120": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento veinte pesos.",
+   "en": "All right. That's 120 pesos in total.",
+   "sit": "Total to pay = 120 pesos"
+  },
+  "lupe_tot_125": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento veinticinco pesos.",
+   "en": "All right. That's 125 pesos in total.",
+   "sit": "Total to pay = 125 pesos"
+  },
+  "lupe_tot_130": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento treinta pesos.",
+   "en": "All right. That's 130 pesos in total.",
+   "sit": "Total to pay = 130 pesos"
+  },
+  "lupe_tot_135": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento treinta y cinco pesos.",
+   "en": "All right. That's 135 pesos in total.",
+   "sit": "Total to pay = 135 pesos"
+  },
+  "lupe_tot_140": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento cuarenta pesos.",
+   "en": "All right. That's 140 pesos in total.",
+   "sit": "Total to pay = 140 pesos"
+  },
+  "lupe_tot_145": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento cuarenta y cinco pesos.",
+   "en": "All right. That's 145 pesos in total.",
+   "sit": "Total to pay = 145 pesos"
+  },
+  "lupe_tot_150": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento cincuenta pesos.",
+   "en": "All right. That's 150 pesos in total.",
+   "sit": "Total to pay = 150 pesos"
+  },
+  "lupe_tot_155": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento cincuenta y cinco pesos.",
+   "en": "All right. That's 155 pesos in total.",
+   "sit": "Total to pay = 155 pesos"
+  },
+  "lupe_tot_160": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento sesenta pesos.",
+   "en": "All right. That's 160 pesos in total.",
+   "sit": "Total to pay = 160 pesos"
+  },
+  "lupe_tot_165": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento sesenta y cinco pesos.",
+   "en": "All right. That's 165 pesos in total.",
+   "sit": "Total to pay = 165 pesos"
+  },
+  "lupe_tot_170": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento setenta pesos.",
+   "en": "All right. That's 170 pesos in total.",
+   "sit": "Total to pay = 170 pesos"
+  },
+  "lupe_tot_175": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento setenta y cinco pesos.",
+   "en": "All right. That's 175 pesos in total.",
+   "sit": "Total to pay = 175 pesos"
+  },
+  "lupe_tot_180": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento ochenta pesos.",
+   "en": "All right. That's 180 pesos in total.",
+   "sit": "Total to pay = 180 pesos"
+  },
+  "lupe_tot_185": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento ochenta y cinco pesos.",
+   "en": "All right. That's 185 pesos in total.",
+   "sit": "Total to pay = 185 pesos"
+  },
+  "lupe_tot_190": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento noventa pesos.",
+   "en": "All right. That's 190 pesos in total.",
+   "sit": "Total to pay = 190 pesos"
+  },
+  "lupe_tot_195": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son ciento noventa y cinco pesos.",
+   "en": "All right. That's 195 pesos in total.",
+   "sit": "Total to pay = 195 pesos"
+  },
+  "lupe_tot_200": {
+   "v": "lupe",
+   "kind": "total",
+   "es": "Muy bien. En total son doscientos pesos.",
+   "en": "All right. That's 200 pesos in total.",
+   "sit": "Total to pay = 200 pesos"
+  },
+  "lupe_chg_5": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 5 pesos. Thank you!",
+   "sit": "Change given = 5 pesos"
+  },
+  "lupe_chg_10": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: diez pesos. ¡Gracias!",
+   "en": "Here is your change: 10 pesos. Thank you!",
+   "sit": "Change given = 10 pesos"
+  },
+  "lupe_chg_15": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: quince pesos. ¡Gracias!",
+   "en": "Here is your change: 15 pesos. Thank you!",
+   "sit": "Change given = 15 pesos"
+  },
+  "lupe_chg_20": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: veinte pesos. ¡Gracias!",
+   "en": "Here is your change: 20 pesos. Thank you!",
+   "sit": "Change given = 20 pesos"
+  },
+  "lupe_chg_25": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: veinticinco pesos. ¡Gracias!",
+   "en": "Here is your change: 25 pesos. Thank you!",
+   "sit": "Change given = 25 pesos"
+  },
+  "lupe_chg_30": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: treinta pesos. ¡Gracias!",
+   "en": "Here is your change: 30 pesos. Thank you!",
+   "sit": "Change given = 30 pesos"
+  },
+  "lupe_chg_35": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: treinta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 35 pesos. Thank you!",
+   "sit": "Change given = 35 pesos"
+  },
+  "lupe_chg_40": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: cuarenta pesos. ¡Gracias!",
+   "en": "Here is your change: 40 pesos. Thank you!",
+   "sit": "Change given = 40 pesos"
+  },
+  "lupe_chg_45": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: cuarenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 45 pesos. Thank you!",
+   "sit": "Change given = 45 pesos"
+  },
+  "lupe_chg_50": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: cincuenta pesos. ¡Gracias!",
+   "en": "Here is your change: 50 pesos. Thank you!",
+   "sit": "Change given = 50 pesos"
+  },
+  "lupe_chg_55": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: cincuenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 55 pesos. Thank you!",
+   "sit": "Change given = 55 pesos"
+  },
+  "lupe_chg_60": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: sesenta pesos. ¡Gracias!",
+   "en": "Here is your change: 60 pesos. Thank you!",
+   "sit": "Change given = 60 pesos"
+  },
+  "lupe_chg_65": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: sesenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 65 pesos. Thank you!",
+   "sit": "Change given = 65 pesos"
+  },
+  "lupe_chg_70": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: setenta pesos. ¡Gracias!",
+   "en": "Here is your change: 70 pesos. Thank you!",
+   "sit": "Change given = 70 pesos"
+  },
+  "lupe_chg_75": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: setenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 75 pesos. Thank you!",
+   "sit": "Change given = 75 pesos"
+  },
+  "lupe_chg_80": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ochenta pesos. ¡Gracias!",
+   "en": "Here is your change: 80 pesos. Thank you!",
+   "sit": "Change given = 80 pesos"
+  },
+  "lupe_chg_85": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ochenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 85 pesos. Thank you!",
+   "sit": "Change given = 85 pesos"
+  },
+  "lupe_chg_90": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: noventa pesos. ¡Gracias!",
+   "en": "Here is your change: 90 pesos. Thank you!",
+   "sit": "Change given = 90 pesos"
+  },
+  "lupe_chg_95": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: noventa y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 95 pesos. Thank you!",
+   "sit": "Change given = 95 pesos"
+  },
+  "lupe_chg_100": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: cien pesos. ¡Gracias!",
+   "en": "Here is your change: 100 pesos. Thank you!",
+   "sit": "Change given = 100 pesos"
+  },
+  "lupe_chg_105": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 105 pesos. Thank you!",
+   "sit": "Change given = 105 pesos"
+  },
+  "lupe_chg_110": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento diez pesos. ¡Gracias!",
+   "en": "Here is your change: 110 pesos. Thank you!",
+   "sit": "Change given = 110 pesos"
+  },
+  "lupe_chg_115": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento quince pesos. ¡Gracias!",
+   "en": "Here is your change: 115 pesos. Thank you!",
+   "sit": "Change given = 115 pesos"
+  },
+  "lupe_chg_120": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento veinte pesos. ¡Gracias!",
+   "en": "Here is your change: 120 pesos. Thank you!",
+   "sit": "Change given = 120 pesos"
+  },
+  "lupe_chg_125": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento veinticinco pesos. ¡Gracias!",
+   "en": "Here is your change: 125 pesos. Thank you!",
+   "sit": "Change given = 125 pesos"
+  },
+  "lupe_chg_130": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento treinta pesos. ¡Gracias!",
+   "en": "Here is your change: 130 pesos. Thank you!",
+   "sit": "Change given = 130 pesos"
+  },
+  "lupe_chg_135": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento treinta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 135 pesos. Thank you!",
+   "sit": "Change given = 135 pesos"
+  },
+  "lupe_chg_140": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento cuarenta pesos. ¡Gracias!",
+   "en": "Here is your change: 140 pesos. Thank you!",
+   "sit": "Change given = 140 pesos"
+  },
+  "lupe_chg_145": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento cuarenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 145 pesos. Thank you!",
+   "sit": "Change given = 145 pesos"
+  },
+  "lupe_chg_150": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento cincuenta pesos. ¡Gracias!",
+   "en": "Here is your change: 150 pesos. Thank you!",
+   "sit": "Change given = 150 pesos"
+  },
+  "lupe_chg_155": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento cincuenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 155 pesos. Thank you!",
+   "sit": "Change given = 155 pesos"
+  },
+  "lupe_chg_160": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento sesenta pesos. ¡Gracias!",
+   "en": "Here is your change: 160 pesos. Thank you!",
+   "sit": "Change given = 160 pesos"
+  },
+  "lupe_chg_165": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento sesenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 165 pesos. Thank you!",
+   "sit": "Change given = 165 pesos"
+  },
+  "lupe_chg_170": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento setenta pesos. ¡Gracias!",
+   "en": "Here is your change: 170 pesos. Thank you!",
+   "sit": "Change given = 170 pesos"
+  },
+  "lupe_chg_175": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento setenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 175 pesos. Thank you!",
+   "sit": "Change given = 175 pesos"
+  },
+  "lupe_chg_180": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento ochenta pesos. ¡Gracias!",
+   "en": "Here is your change: 180 pesos. Thank you!",
+   "sit": "Change given = 180 pesos"
+  },
+  "lupe_chg_185": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento ochenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 185 pesos. Thank you!",
+   "sit": "Change given = 185 pesos"
+  },
+  "lupe_chg_190": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento noventa pesos. ¡Gracias!",
+   "en": "Here is your change: 190 pesos. Thank you!",
+   "sit": "Change given = 190 pesos"
+  },
+  "lupe_chg_195": {
+   "v": "lupe",
+   "kind": "change",
+   "es": "Aquí tiene su cambio: ciento noventa y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 195 pesos. Thank you!",
+   "sit": "Change given = 195 pesos"
+  },
+  "chuy_tot_5": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son cinco pesos.",
+   "en": "That's 5 pesos.",
+   "sit": "Total to pay = 5 pesos"
+  },
+  "chuy_tot_10": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son diez pesos.",
+   "en": "That's 10 pesos.",
+   "sit": "Total to pay = 10 pesos"
+  },
+  "chuy_tot_15": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son quince pesos.",
+   "en": "That's 15 pesos.",
+   "sit": "Total to pay = 15 pesos"
+  },
+  "chuy_tot_20": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son veinte pesos.",
+   "en": "That's 20 pesos.",
+   "sit": "Total to pay = 20 pesos"
+  },
+  "chuy_tot_25": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son veinticinco pesos.",
+   "en": "That's 25 pesos.",
+   "sit": "Total to pay = 25 pesos"
+  },
+  "chuy_tot_30": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son treinta pesos.",
+   "en": "That's 30 pesos.",
+   "sit": "Total to pay = 30 pesos"
+  },
+  "chuy_tot_35": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son treinta y cinco pesos.",
+   "en": "That's 35 pesos.",
+   "sit": "Total to pay = 35 pesos"
+  },
+  "chuy_tot_40": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son cuarenta pesos.",
+   "en": "That's 40 pesos.",
+   "sit": "Total to pay = 40 pesos"
+  },
+  "chuy_tot_45": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son cuarenta y cinco pesos.",
+   "en": "That's 45 pesos.",
+   "sit": "Total to pay = 45 pesos"
+  },
+  "chuy_tot_50": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son cincuenta pesos.",
+   "en": "That's 50 pesos.",
+   "sit": "Total to pay = 50 pesos"
+  },
+  "chuy_tot_55": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son cincuenta y cinco pesos.",
+   "en": "That's 55 pesos.",
+   "sit": "Total to pay = 55 pesos"
+  },
+  "chuy_tot_60": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son sesenta pesos.",
+   "en": "That's 60 pesos.",
+   "sit": "Total to pay = 60 pesos"
+  },
+  "chuy_tot_65": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son sesenta y cinco pesos.",
+   "en": "That's 65 pesos.",
+   "sit": "Total to pay = 65 pesos"
+  },
+  "chuy_tot_70": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son setenta pesos.",
+   "en": "That's 70 pesos.",
+   "sit": "Total to pay = 70 pesos"
+  },
+  "chuy_tot_75": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son setenta y cinco pesos.",
+   "en": "That's 75 pesos.",
+   "sit": "Total to pay = 75 pesos"
+  },
+  "chuy_tot_80": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ochenta pesos.",
+   "en": "That's 80 pesos.",
+   "sit": "Total to pay = 80 pesos"
+  },
+  "chuy_tot_85": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ochenta y cinco pesos.",
+   "en": "That's 85 pesos.",
+   "sit": "Total to pay = 85 pesos"
+  },
+  "chuy_tot_90": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son noventa pesos.",
+   "en": "That's 90 pesos.",
+   "sit": "Total to pay = 90 pesos"
+  },
+  "chuy_tot_95": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son noventa y cinco pesos.",
+   "en": "That's 95 pesos.",
+   "sit": "Total to pay = 95 pesos"
+  },
+  "chuy_tot_100": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son cien pesos.",
+   "en": "That's 100 pesos.",
+   "sit": "Total to pay = 100 pesos"
+  },
+  "chuy_tot_105": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento cinco pesos.",
+   "en": "That's 105 pesos.",
+   "sit": "Total to pay = 105 pesos"
+  },
+  "chuy_tot_110": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento diez pesos.",
+   "en": "That's 110 pesos.",
+   "sit": "Total to pay = 110 pesos"
+  },
+  "chuy_tot_115": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento quince pesos.",
+   "en": "That's 115 pesos.",
+   "sit": "Total to pay = 115 pesos"
+  },
+  "chuy_tot_120": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento veinte pesos.",
+   "en": "That's 120 pesos.",
+   "sit": "Total to pay = 120 pesos"
+  },
+  "chuy_tot_125": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento veinticinco pesos.",
+   "en": "That's 125 pesos.",
+   "sit": "Total to pay = 125 pesos"
+  },
+  "chuy_tot_130": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento treinta pesos.",
+   "en": "That's 130 pesos.",
+   "sit": "Total to pay = 130 pesos"
+  },
+  "chuy_tot_135": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento treinta y cinco pesos.",
+   "en": "That's 135 pesos.",
+   "sit": "Total to pay = 135 pesos"
+  },
+  "chuy_tot_140": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento cuarenta pesos.",
+   "en": "That's 140 pesos.",
+   "sit": "Total to pay = 140 pesos"
+  },
+  "chuy_tot_145": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento cuarenta y cinco pesos.",
+   "en": "That's 145 pesos.",
+   "sit": "Total to pay = 145 pesos"
+  },
+  "chuy_tot_150": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento cincuenta pesos.",
+   "en": "That's 150 pesos.",
+   "sit": "Total to pay = 150 pesos"
+  },
+  "chuy_tot_155": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento cincuenta y cinco pesos.",
+   "en": "That's 155 pesos.",
+   "sit": "Total to pay = 155 pesos"
+  },
+  "chuy_tot_160": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento sesenta pesos.",
+   "en": "That's 160 pesos.",
+   "sit": "Total to pay = 160 pesos"
+  },
+  "chuy_tot_165": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento sesenta y cinco pesos.",
+   "en": "That's 165 pesos.",
+   "sit": "Total to pay = 165 pesos"
+  },
+  "chuy_tot_170": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento setenta pesos.",
+   "en": "That's 170 pesos.",
+   "sit": "Total to pay = 170 pesos"
+  },
+  "chuy_tot_175": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento setenta y cinco pesos.",
+   "en": "That's 175 pesos.",
+   "sit": "Total to pay = 175 pesos"
+  },
+  "chuy_tot_180": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento ochenta pesos.",
+   "en": "That's 180 pesos.",
+   "sit": "Total to pay = 180 pesos"
+  },
+  "chuy_tot_185": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento ochenta y cinco pesos.",
+   "en": "That's 185 pesos.",
+   "sit": "Total to pay = 185 pesos"
+  },
+  "chuy_tot_190": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento noventa pesos.",
+   "en": "That's 190 pesos.",
+   "sit": "Total to pay = 190 pesos"
+  },
+  "chuy_tot_195": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son ciento noventa y cinco pesos.",
+   "en": "That's 195 pesos.",
+   "sit": "Total to pay = 195 pesos"
+  },
+  "chuy_tot_200": {
+   "v": "chuy",
+   "kind": "total",
+   "es": "Son doscientos pesos.",
+   "en": "That's 200 pesos.",
+   "sit": "Total to pay = 200 pesos"
+  },
+  "chuy_chg_5": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son cinco pesos. Gracias.",
+   "en": "Your change is 5 pesos. Thank you.",
+   "sit": "Change given = 5 pesos"
+  },
+  "chuy_chg_10": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son diez pesos. Gracias.",
+   "en": "Your change is 10 pesos. Thank you.",
+   "sit": "Change given = 10 pesos"
+  },
+  "chuy_chg_15": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son quince pesos. Gracias.",
+   "en": "Your change is 15 pesos. Thank you.",
+   "sit": "Change given = 15 pesos"
+  },
+  "chuy_chg_20": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son veinte pesos. Gracias.",
+   "en": "Your change is 20 pesos. Thank you.",
+   "sit": "Change given = 20 pesos"
+  },
+  "chuy_chg_25": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son veinticinco pesos. Gracias.",
+   "en": "Your change is 25 pesos. Thank you.",
+   "sit": "Change given = 25 pesos"
+  },
+  "chuy_chg_30": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son treinta pesos. Gracias.",
+   "en": "Your change is 30 pesos. Thank you.",
+   "sit": "Change given = 30 pesos"
+  },
+  "chuy_chg_35": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son treinta y cinco pesos. Gracias.",
+   "en": "Your change is 35 pesos. Thank you.",
+   "sit": "Change given = 35 pesos"
+  },
+  "chuy_chg_40": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son cuarenta pesos. Gracias.",
+   "en": "Your change is 40 pesos. Thank you.",
+   "sit": "Change given = 40 pesos"
+  },
+  "chuy_chg_45": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son cuarenta y cinco pesos. Gracias.",
+   "en": "Your change is 45 pesos. Thank you.",
+   "sit": "Change given = 45 pesos"
+  },
+  "chuy_chg_50": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son cincuenta pesos. Gracias.",
+   "en": "Your change is 50 pesos. Thank you.",
+   "sit": "Change given = 50 pesos"
+  },
+  "chuy_chg_55": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son cincuenta y cinco pesos. Gracias.",
+   "en": "Your change is 55 pesos. Thank you.",
+   "sit": "Change given = 55 pesos"
+  },
+  "chuy_chg_60": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son sesenta pesos. Gracias.",
+   "en": "Your change is 60 pesos. Thank you.",
+   "sit": "Change given = 60 pesos"
+  },
+  "chuy_chg_65": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son sesenta y cinco pesos. Gracias.",
+   "en": "Your change is 65 pesos. Thank you.",
+   "sit": "Change given = 65 pesos"
+  },
+  "chuy_chg_70": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son setenta pesos. Gracias.",
+   "en": "Your change is 70 pesos. Thank you.",
+   "sit": "Change given = 70 pesos"
+  },
+  "chuy_chg_75": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son setenta y cinco pesos. Gracias.",
+   "en": "Your change is 75 pesos. Thank you.",
+   "sit": "Change given = 75 pesos"
+  },
+  "chuy_chg_80": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ochenta pesos. Gracias.",
+   "en": "Your change is 80 pesos. Thank you.",
+   "sit": "Change given = 80 pesos"
+  },
+  "chuy_chg_85": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ochenta y cinco pesos. Gracias.",
+   "en": "Your change is 85 pesos. Thank you.",
+   "sit": "Change given = 85 pesos"
+  },
+  "chuy_chg_90": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son noventa pesos. Gracias.",
+   "en": "Your change is 90 pesos. Thank you.",
+   "sit": "Change given = 90 pesos"
+  },
+  "chuy_chg_95": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son noventa y cinco pesos. Gracias.",
+   "en": "Your change is 95 pesos. Thank you.",
+   "sit": "Change given = 95 pesos"
+  },
+  "chuy_chg_100": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son cien pesos. Gracias.",
+   "en": "Your change is 100 pesos. Thank you.",
+   "sit": "Change given = 100 pesos"
+  },
+  "chuy_chg_105": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento cinco pesos. Gracias.",
+   "en": "Your change is 105 pesos. Thank you.",
+   "sit": "Change given = 105 pesos"
+  },
+  "chuy_chg_110": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento diez pesos. Gracias.",
+   "en": "Your change is 110 pesos. Thank you.",
+   "sit": "Change given = 110 pesos"
+  },
+  "chuy_chg_115": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento quince pesos. Gracias.",
+   "en": "Your change is 115 pesos. Thank you.",
+   "sit": "Change given = 115 pesos"
+  },
+  "chuy_chg_120": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento veinte pesos. Gracias.",
+   "en": "Your change is 120 pesos. Thank you.",
+   "sit": "Change given = 120 pesos"
+  },
+  "chuy_chg_125": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento veinticinco pesos. Gracias.",
+   "en": "Your change is 125 pesos. Thank you.",
+   "sit": "Change given = 125 pesos"
+  },
+  "chuy_chg_130": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento treinta pesos. Gracias.",
+   "en": "Your change is 130 pesos. Thank you.",
+   "sit": "Change given = 130 pesos"
+  },
+  "chuy_chg_135": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento treinta y cinco pesos. Gracias.",
+   "en": "Your change is 135 pesos. Thank you.",
+   "sit": "Change given = 135 pesos"
+  },
+  "chuy_chg_140": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento cuarenta pesos. Gracias.",
+   "en": "Your change is 140 pesos. Thank you.",
+   "sit": "Change given = 140 pesos"
+  },
+  "chuy_chg_145": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento cuarenta y cinco pesos. Gracias.",
+   "en": "Your change is 145 pesos. Thank you.",
+   "sit": "Change given = 145 pesos"
+  },
+  "chuy_chg_150": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento cincuenta pesos. Gracias.",
+   "en": "Your change is 150 pesos. Thank you.",
+   "sit": "Change given = 150 pesos"
+  },
+  "chuy_chg_155": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento cincuenta y cinco pesos. Gracias.",
+   "en": "Your change is 155 pesos. Thank you.",
+   "sit": "Change given = 155 pesos"
+  },
+  "chuy_chg_160": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento sesenta pesos. Gracias.",
+   "en": "Your change is 160 pesos. Thank you.",
+   "sit": "Change given = 160 pesos"
+  },
+  "chuy_chg_165": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento sesenta y cinco pesos. Gracias.",
+   "en": "Your change is 165 pesos. Thank you.",
+   "sit": "Change given = 165 pesos"
+  },
+  "chuy_chg_170": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento setenta pesos. Gracias.",
+   "en": "Your change is 170 pesos. Thank you.",
+   "sit": "Change given = 170 pesos"
+  },
+  "chuy_chg_175": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento setenta y cinco pesos. Gracias.",
+   "en": "Your change is 175 pesos. Thank you.",
+   "sit": "Change given = 175 pesos"
+  },
+  "chuy_chg_180": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento ochenta pesos. Gracias.",
+   "en": "Your change is 180 pesos. Thank you.",
+   "sit": "Change given = 180 pesos"
+  },
+  "chuy_chg_185": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento ochenta y cinco pesos. Gracias.",
+   "en": "Your change is 185 pesos. Thank you.",
+   "sit": "Change given = 185 pesos"
+  },
+  "chuy_chg_190": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento noventa pesos. Gracias.",
+   "en": "Your change is 190 pesos. Thank you.",
+   "sit": "Change given = 190 pesos"
+  },
+  "chuy_chg_195": {
+   "v": "chuy",
+   "kind": "change",
+   "es": "Su cambio son ciento noventa y cinco pesos. Gracias.",
+   "en": "Your change is 195 pesos. Thank you.",
+   "sit": "Change given = 195 pesos"
+  },
+  "rosa_tot_5": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son cinco pesos.",
+   "en": "Ready! That's 5 pesos.",
+   "sit": "Total to pay = 5 pesos"
+  },
+  "rosa_tot_10": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son diez pesos.",
+   "en": "Ready! That's 10 pesos.",
+   "sit": "Total to pay = 10 pesos"
+  },
+  "rosa_tot_15": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son quince pesos.",
+   "en": "Ready! That's 15 pesos.",
+   "sit": "Total to pay = 15 pesos"
+  },
+  "rosa_tot_20": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son veinte pesos.",
+   "en": "Ready! That's 20 pesos.",
+   "sit": "Total to pay = 20 pesos"
+  },
+  "rosa_tot_25": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son veinticinco pesos.",
+   "en": "Ready! That's 25 pesos.",
+   "sit": "Total to pay = 25 pesos"
+  },
+  "rosa_tot_30": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son treinta pesos.",
+   "en": "Ready! That's 30 pesos.",
+   "sit": "Total to pay = 30 pesos"
+  },
+  "rosa_tot_35": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son treinta y cinco pesos.",
+   "en": "Ready! That's 35 pesos.",
+   "sit": "Total to pay = 35 pesos"
+  },
+  "rosa_tot_40": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son cuarenta pesos.",
+   "en": "Ready! That's 40 pesos.",
+   "sit": "Total to pay = 40 pesos"
+  },
+  "rosa_tot_45": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son cuarenta y cinco pesos.",
+   "en": "Ready! That's 45 pesos.",
+   "sit": "Total to pay = 45 pesos"
+  },
+  "rosa_tot_50": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son cincuenta pesos.",
+   "en": "Ready! That's 50 pesos.",
+   "sit": "Total to pay = 50 pesos"
+  },
+  "rosa_tot_55": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son cincuenta y cinco pesos.",
+   "en": "Ready! That's 55 pesos.",
+   "sit": "Total to pay = 55 pesos"
+  },
+  "rosa_tot_60": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son sesenta pesos.",
+   "en": "Ready! That's 60 pesos.",
+   "sit": "Total to pay = 60 pesos"
+  },
+  "rosa_tot_65": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son sesenta y cinco pesos.",
+   "en": "Ready! That's 65 pesos.",
+   "sit": "Total to pay = 65 pesos"
+  },
+  "rosa_tot_70": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son setenta pesos.",
+   "en": "Ready! That's 70 pesos.",
+   "sit": "Total to pay = 70 pesos"
+  },
+  "rosa_tot_75": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son setenta y cinco pesos.",
+   "en": "Ready! That's 75 pesos.",
+   "sit": "Total to pay = 75 pesos"
+  },
+  "rosa_tot_80": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ochenta pesos.",
+   "en": "Ready! That's 80 pesos.",
+   "sit": "Total to pay = 80 pesos"
+  },
+  "rosa_tot_85": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ochenta y cinco pesos.",
+   "en": "Ready! That's 85 pesos.",
+   "sit": "Total to pay = 85 pesos"
+  },
+  "rosa_tot_90": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son noventa pesos.",
+   "en": "Ready! That's 90 pesos.",
+   "sit": "Total to pay = 90 pesos"
+  },
+  "rosa_tot_95": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son noventa y cinco pesos.",
+   "en": "Ready! That's 95 pesos.",
+   "sit": "Total to pay = 95 pesos"
+  },
+  "rosa_tot_100": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son cien pesos.",
+   "en": "Ready! That's 100 pesos.",
+   "sit": "Total to pay = 100 pesos"
+  },
+  "rosa_tot_105": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento cinco pesos.",
+   "en": "Ready! That's 105 pesos.",
+   "sit": "Total to pay = 105 pesos"
+  },
+  "rosa_tot_110": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento diez pesos.",
+   "en": "Ready! That's 110 pesos.",
+   "sit": "Total to pay = 110 pesos"
+  },
+  "rosa_tot_115": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento quince pesos.",
+   "en": "Ready! That's 115 pesos.",
+   "sit": "Total to pay = 115 pesos"
+  },
+  "rosa_tot_120": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento veinte pesos.",
+   "en": "Ready! That's 120 pesos.",
+   "sit": "Total to pay = 120 pesos"
+  },
+  "rosa_tot_125": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento veinticinco pesos.",
+   "en": "Ready! That's 125 pesos.",
+   "sit": "Total to pay = 125 pesos"
+  },
+  "rosa_tot_130": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento treinta pesos.",
+   "en": "Ready! That's 130 pesos.",
+   "sit": "Total to pay = 130 pesos"
+  },
+  "rosa_tot_135": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento treinta y cinco pesos.",
+   "en": "Ready! That's 135 pesos.",
+   "sit": "Total to pay = 135 pesos"
+  },
+  "rosa_tot_140": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento cuarenta pesos.",
+   "en": "Ready! That's 140 pesos.",
+   "sit": "Total to pay = 140 pesos"
+  },
+  "rosa_tot_145": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento cuarenta y cinco pesos.",
+   "en": "Ready! That's 145 pesos.",
+   "sit": "Total to pay = 145 pesos"
+  },
+  "rosa_tot_150": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento cincuenta pesos.",
+   "en": "Ready! That's 150 pesos.",
+   "sit": "Total to pay = 150 pesos"
+  },
+  "rosa_tot_155": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento cincuenta y cinco pesos.",
+   "en": "Ready! That's 155 pesos.",
+   "sit": "Total to pay = 155 pesos"
+  },
+  "rosa_tot_160": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento sesenta pesos.",
+   "en": "Ready! That's 160 pesos.",
+   "sit": "Total to pay = 160 pesos"
+  },
+  "rosa_tot_165": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento sesenta y cinco pesos.",
+   "en": "Ready! That's 165 pesos.",
+   "sit": "Total to pay = 165 pesos"
+  },
+  "rosa_tot_170": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento setenta pesos.",
+   "en": "Ready! That's 170 pesos.",
+   "sit": "Total to pay = 170 pesos"
+  },
+  "rosa_tot_175": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento setenta y cinco pesos.",
+   "en": "Ready! That's 175 pesos.",
+   "sit": "Total to pay = 175 pesos"
+  },
+  "rosa_tot_180": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento ochenta pesos.",
+   "en": "Ready! That's 180 pesos.",
+   "sit": "Total to pay = 180 pesos"
+  },
+  "rosa_tot_185": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento ochenta y cinco pesos.",
+   "en": "Ready! That's 185 pesos.",
+   "sit": "Total to pay = 185 pesos"
+  },
+  "rosa_tot_190": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento noventa pesos.",
+   "en": "Ready! That's 190 pesos.",
+   "sit": "Total to pay = 190 pesos"
+  },
+  "rosa_tot_195": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son ciento noventa y cinco pesos.",
+   "en": "Ready! That's 195 pesos.",
+   "sit": "Total to pay = 195 pesos"
+  },
+  "rosa_tot_200": {
+   "v": "rosa",
+   "kind": "total",
+   "es": "¡Listo! Son doscientos pesos.",
+   "en": "Ready! That's 200 pesos.",
+   "sit": "Total to pay = 200 pesos"
+  },
+  "rosa_chg_5": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 5 pesos. Thank you!",
+   "sit": "Change given = 5 pesos"
+  },
+  "rosa_chg_10": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: diez pesos. ¡Gracias!",
+   "en": "Here is your change: 10 pesos. Thank you!",
+   "sit": "Change given = 10 pesos"
+  },
+  "rosa_chg_15": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: quince pesos. ¡Gracias!",
+   "en": "Here is your change: 15 pesos. Thank you!",
+   "sit": "Change given = 15 pesos"
+  },
+  "rosa_chg_20": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: veinte pesos. ¡Gracias!",
+   "en": "Here is your change: 20 pesos. Thank you!",
+   "sit": "Change given = 20 pesos"
+  },
+  "rosa_chg_25": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: veinticinco pesos. ¡Gracias!",
+   "en": "Here is your change: 25 pesos. Thank you!",
+   "sit": "Change given = 25 pesos"
+  },
+  "rosa_chg_30": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: treinta pesos. ¡Gracias!",
+   "en": "Here is your change: 30 pesos. Thank you!",
+   "sit": "Change given = 30 pesos"
+  },
+  "rosa_chg_35": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: treinta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 35 pesos. Thank you!",
+   "sit": "Change given = 35 pesos"
+  },
+  "rosa_chg_40": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: cuarenta pesos. ¡Gracias!",
+   "en": "Here is your change: 40 pesos. Thank you!",
+   "sit": "Change given = 40 pesos"
+  },
+  "rosa_chg_45": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: cuarenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 45 pesos. Thank you!",
+   "sit": "Change given = 45 pesos"
+  },
+  "rosa_chg_50": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: cincuenta pesos. ¡Gracias!",
+   "en": "Here is your change: 50 pesos. Thank you!",
+   "sit": "Change given = 50 pesos"
+  },
+  "rosa_chg_55": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: cincuenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 55 pesos. Thank you!",
+   "sit": "Change given = 55 pesos"
+  },
+  "rosa_chg_60": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: sesenta pesos. ¡Gracias!",
+   "en": "Here is your change: 60 pesos. Thank you!",
+   "sit": "Change given = 60 pesos"
+  },
+  "rosa_chg_65": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: sesenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 65 pesos. Thank you!",
+   "sit": "Change given = 65 pesos"
+  },
+  "rosa_chg_70": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: setenta pesos. ¡Gracias!",
+   "en": "Here is your change: 70 pesos. Thank you!",
+   "sit": "Change given = 70 pesos"
+  },
+  "rosa_chg_75": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: setenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 75 pesos. Thank you!",
+   "sit": "Change given = 75 pesos"
+  },
+  "rosa_chg_80": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ochenta pesos. ¡Gracias!",
+   "en": "Here is your change: 80 pesos. Thank you!",
+   "sit": "Change given = 80 pesos"
+  },
+  "rosa_chg_85": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ochenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 85 pesos. Thank you!",
+   "sit": "Change given = 85 pesos"
+  },
+  "rosa_chg_90": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: noventa pesos. ¡Gracias!",
+   "en": "Here is your change: 90 pesos. Thank you!",
+   "sit": "Change given = 90 pesos"
+  },
+  "rosa_chg_95": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: noventa y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 95 pesos. Thank you!",
+   "sit": "Change given = 95 pesos"
+  },
+  "rosa_chg_100": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: cien pesos. ¡Gracias!",
+   "en": "Here is your change: 100 pesos. Thank you!",
+   "sit": "Change given = 100 pesos"
+  },
+  "rosa_chg_105": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 105 pesos. Thank you!",
+   "sit": "Change given = 105 pesos"
+  },
+  "rosa_chg_110": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento diez pesos. ¡Gracias!",
+   "en": "Here is your change: 110 pesos. Thank you!",
+   "sit": "Change given = 110 pesos"
+  },
+  "rosa_chg_115": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento quince pesos. ¡Gracias!",
+   "en": "Here is your change: 115 pesos. Thank you!",
+   "sit": "Change given = 115 pesos"
+  },
+  "rosa_chg_120": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento veinte pesos. ¡Gracias!",
+   "en": "Here is your change: 120 pesos. Thank you!",
+   "sit": "Change given = 120 pesos"
+  },
+  "rosa_chg_125": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento veinticinco pesos. ¡Gracias!",
+   "en": "Here is your change: 125 pesos. Thank you!",
+   "sit": "Change given = 125 pesos"
+  },
+  "rosa_chg_130": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento treinta pesos. ¡Gracias!",
+   "en": "Here is your change: 130 pesos. Thank you!",
+   "sit": "Change given = 130 pesos"
+  },
+  "rosa_chg_135": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento treinta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 135 pesos. Thank you!",
+   "sit": "Change given = 135 pesos"
+  },
+  "rosa_chg_140": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento cuarenta pesos. ¡Gracias!",
+   "en": "Here is your change: 140 pesos. Thank you!",
+   "sit": "Change given = 140 pesos"
+  },
+  "rosa_chg_145": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento cuarenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 145 pesos. Thank you!",
+   "sit": "Change given = 145 pesos"
+  },
+  "rosa_chg_150": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento cincuenta pesos. ¡Gracias!",
+   "en": "Here is your change: 150 pesos. Thank you!",
+   "sit": "Change given = 150 pesos"
+  },
+  "rosa_chg_155": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento cincuenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 155 pesos. Thank you!",
+   "sit": "Change given = 155 pesos"
+  },
+  "rosa_chg_160": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento sesenta pesos. ¡Gracias!",
+   "en": "Here is your change: 160 pesos. Thank you!",
+   "sit": "Change given = 160 pesos"
+  },
+  "rosa_chg_165": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento sesenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 165 pesos. Thank you!",
+   "sit": "Change given = 165 pesos"
+  },
+  "rosa_chg_170": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento setenta pesos. ¡Gracias!",
+   "en": "Here is your change: 170 pesos. Thank you!",
+   "sit": "Change given = 170 pesos"
+  },
+  "rosa_chg_175": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento setenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 175 pesos. Thank you!",
+   "sit": "Change given = 175 pesos"
+  },
+  "rosa_chg_180": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento ochenta pesos. ¡Gracias!",
+   "en": "Here is your change: 180 pesos. Thank you!",
+   "sit": "Change given = 180 pesos"
+  },
+  "rosa_chg_185": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento ochenta y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 185 pesos. Thank you!",
+   "sit": "Change given = 185 pesos"
+  },
+  "rosa_chg_190": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento noventa pesos. ¡Gracias!",
+   "en": "Here is your change: 190 pesos. Thank you!",
+   "sit": "Change given = 190 pesos"
+  },
+  "rosa_chg_195": {
+   "v": "rosa",
+   "kind": "change",
+   "es": "Aquí está su cambio: ciento noventa y cinco pesos. ¡Gracias!",
+   "en": "Here is your change: 195 pesos. Thank you!",
+   "sit": "Change given = 195 pesos"
+  }
+ },
+ "missions": [
+  {
+   "id": "cena",
+   "title": "La cena de la familia",
+   "en": "Family dinner",
+   "time": "pm",
+   "budget": 150,
+   "blurb": "Buy potatoes and tomatoes for a soup, and a chicken for dinner.",
+   "list": [
+    {
+     "v": "lupe",
+     "item": "papas",
+     "q": "one"
+    },
+    {
+     "v": "lupe",
+     "item": "tomates",
+     "q": "half"
+    },
+    {
+     "v": "chuy",
+     "item": "pollo",
+     "q": "one"
+    }
+   ]
+  },
+  {
+   "id": "desayuno",
+   "title": "Desayuno en el mercado",
+   "en": "Breakfast at the market",
+   "time": "am",
+   "budget": 200,
+   "blurb": "Tacos, juice and coffee for breakfast, plus an avocado for later.",
+   "list": [
+    {
+     "v": "rosa",
+     "item": "pastor",
+     "q": "t4"
+    },
+    {
+     "v": "rosa",
+     "item": "jnaranja",
+     "q": "d2"
+    },
+    {
+     "v": "rosa",
+     "item": "cafe",
+     "q": "d2"
+    },
+    {
+     "v": "lupe",
+     "item": "aguacates",
+     "q": "half"
+    }
+   ]
+  },
+  {
+   "id": "almuerzo",
+   "title": "Almuerzo con amigos",
+   "en": "Lunch with friends",
+   "time": "pm",
+   "budget": 200,
+   "blurb": "Your friends are coming. Order tacos and drinks.",
+   "list": [
+    {
+     "v": "rosa",
+     "item": "tpescado",
+     "q": "t3"
+    },
+    {
+     "v": "rosa",
+     "item": "tcamaron",
+     "q": "t2"
+    },
+    {
+     "v": "rosa",
+     "item": "agua",
+     "q": "d1"
+    },
+    {
+     "v": "rosa",
+     "item": "limonada",
+     "q": "d1"
+    }
+   ]
+  },
+  {
+   "id": "ceviche",
+   "title": "Ceviche para la familia",
+   "en": "Ceviche for the family",
+   "time": "am",
+   "budget": 250,
+   "blurb": "Fish, limes and onions for ceviche, and lemonade to drink.",
+   "list": [
+    {
+     "v": "chuy",
+     "item": "pescado",
+     "q": "one"
+    },
+    {
+     "v": "lupe",
+     "item": "limones",
+     "q": "one"
+    },
+    {
+     "v": "lupe",
+     "item": "cebollas",
+     "q": "half"
+    },
+    {
+     "v": "rosa",
+     "item": "limonada",
+     "q": "d2"
+    }
+   ]
+  },
+  {
+   "id": "asada",
+   "title": "Carne asada del domingo",
+   "en": "Sunday barbecue",
+   "time": "pm",
+   "budget": 250,
+   "blurb": "Two kinds of meat, onions and potatoes for the grill.",
+   "list": [
+    {
+     "v": "chuy",
+     "item": "res",
+     "q": "half"
+    },
+    {
+     "v": "chuy",
+     "item": "chuletas",
+     "q": "half"
+    },
+    {
+     "v": "lupe",
+     "item": "cebollas",
+     "q": "one"
+    },
+    {
+     "v": "lupe",
+     "item": "papas",
+     "q": "two"
+    }
+   ]
+  }
+ ]
+}

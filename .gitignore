@@ -1,0 +1,7 @@
+# secrets and per-server files: never commit these
+config.php
+storage/*
+!storage/.htaccess
+!storage/index.html
+*.zip
+.DS_Store
