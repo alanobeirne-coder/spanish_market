@@ -27,8 +27,17 @@ foreach (['index.html', 'game.js', 'art.js', 'style.css', 'data.js', 'data.json'
 $data = is_file("$gd/data.json") ? json_decode((string)file_get_contents("$gd/data.json"), true) : null;
 $nLines = is_array($data) ? count($data['lines']) : 0;
 $nAudio = count(glob("$gd/audio/*.mp3") ?: []);
-chk('game/audio/ folder is writable (needed once, for make-audio.php)', is_dir("$gd/audio") && is_writable("$gd/audio"), "$gd/audio");
-chk('Vendor audio files made', $nLines > 0 && $nAudio >= $nLines, "$nAudio of $nLines lines have an mp3 (the game still works without them, using the browser voice)");
+$remote = rtrim((string)($c['game_base_url'] ?? ''), '/');
+if ($remote !== '') {
+    // Game and voices are served from GitHub Pages, so check them there.
+    [$s1, $b1] = http('GET', $remote . '/index.html', null, [], 15);
+    chk('GitHub Pages game loads (game_base_url)', $s1 === 200 && str_contains($b1, '<!--BASE-->'), $remote . '/index.html  HTTP ' . $s1);
+    [$s2, $b2] = http('GET', $remote . '/audio/lupe_greet_am.mp3', null, [], 20);
+    chk('A vendor voice loads from GitHub Pages', $s2 === 200 && strlen($b2) > 500, 'audio/lupe_greet_am.mp3  HTTP ' . $s2 . ' (the voices are made by the GitHub Action)');
+} else {
+    chk('game/audio/ folder is writable (needed once, for make-audio.php)', is_dir("$gd/audio") && is_writable("$gd/audio"), "$gd/audio");
+    chk('Vendor audio files made', $nLines > 0 && $nAudio >= $nLines, "$nAudio of $nLines lines have an mp3 (the game still works without them, using the browser voice)");
+}
 
 try { $jwk = tool_jwk(); chk('Private key loads', true, 'key id ' . $jwk['kid']); }
 catch (Throwable $e) { chk('Private key loads', false, $e->getMessage()); }
